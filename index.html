@@ -1,0 +1,631 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>THE PRIVATE GREEN｜人工芝で、我が家のお庭がアプローチ＆パター場になる。</title>
+<meta name="description" content="我が家の庭が、アプローチからパットまで本当に打てるアプローチ＆パター場に。友人との勝負も、家族との時間も、毎日の練習も。お庭の写真を送るだけで、完成イメージ動画を無料でお届けします。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Noto+Serif+JP:wght@500;700&family=Shippori+Mincho:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+<style>
+/* ===== 基本設定 ===== */
+:root{
+  --green:#1F4A2E; --green-dark:#163522; --gold:#B8954A; --gold-light:#D9C08A;
+  --ink:#1C1F1D; --sub:#4D554F; --line:#DAD8D0; --bg:#F6F5F1; --pale:#EEF3EE; --ph:#DDE2DC;
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:'Noto Sans JP',sans-serif;color:var(--ink);background:var(--bg);font-size:15px;line-height:1.8}
+h1,h2,h3{line-height:1.4}
+.serif{font-family:'Noto Serif JP',serif}
+a{color:var(--green)} a:hover{color:var(--green-dark)}
+img,video{max-width:100%;display:block}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+section{padding:72px 0}
+.eyebrow{margin:0;color:var(--green);font-weight:700;letter-spacing:.1em;font-size:14px}
+.h2{margin:8px 0 32px;font-family:'Noto Serif JP',serif;font-size:clamp(24px,3.2vw,32px)}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 32px}
+.ph{background:var(--ph);display:flex;align-items:center;justify-content:center;text-align:center;color:var(--sub);font-size:13px;padding:12px}
+.btn{display:inline-block;background:var(--gold);color:var(--ink);text-decoration:none;padding:16px 28px;border-radius:4px;font-weight:700;font-size:17px;border:none;cursor:pointer;font-family:inherit}
+.btn:hover{background:#A8853C;color:var(--ink)}
+@media (max-width:760px){
+  .grid3,.grid2{grid-template-columns:1fr}
+  section{padding:56px 0}
+}
+
+/* ===== ヘッダー ===== */
+/* ヘッダー：最初は動画の上に透明で重ね、スクロールすると白背景に切り替わる */
+.header{position:absolute;top:0;left:0;right:0;z-index:20;background:transparent;border-bottom:1px solid transparent;color:#fff;transition:background .4s,color .4s,border-color .4s;animation:fadeIn 2s ease 6.8s both}
+.header.solid{background:#fff;color:var(--ink);border-bottom-color:var(--line)}
+/* ===== 最初の表示：見出し → 動画 → ヘッダーの順にふわっと表示 ===== */
+@keyframes textIn{0%{opacity:0;transform:translateY(14px);filter:blur(14px);letter-spacing:.24em}60%{opacity:.85;filter:blur(3px)}100%{opacity:1;transform:none;filter:none;letter-spacing:.12em}}
+@keyframes toWhite{to{color:#fff;text-shadow:0 2px 16px rgba(0,0,0,.35)}}
+@keyframes fadeIn{from{opacity:0}to{opacity:1}}
+.nb{display:inline-block}
+@media (prefers-reduced-motion:reduce){.header,.feature,.hero h1,.hero .h1-pre,.hero video,.hero::after{animation:none!important;opacity:1!important;filter:none!important;transform:none!important}.hero h1,.hero .h1-pre{color:#fff}}
+.header .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 16px;padding-top:18px;padding-bottom:18px;max-width:1320px}
+.logo{font-family:'Cormorant Garamond','Shippori Mincho',serif;font-weight:500;font-size:clamp(20px,2vw,26px);letter-spacing:.14em;color:inherit;text-decoration:none}
+.header-right{display:flex;flex-wrap:wrap;gap:16px;align-items:center}
+.area{font-size:12px;letter-spacing:.06em;opacity:.9}
+.tel{text-decoration:none;font-weight:700;font-size:16px;line-height:1.3;color:inherit;letter-spacing:.04em}
+.tel:hover{color:inherit;opacity:.8}
+.tel small{display:block;font-size:11px;font-weight:400;opacity:.85}
+.header .btn{padding:12px 20px;font-size:14px;background:#fff;color:var(--ink);letter-spacing:.06em;border-radius:0}
+.header.solid .btn{background:var(--green);color:#fff}
+.header .btn:hover{background:#EDEBE4;color:var(--ink)}
+.header.solid .btn:hover{background:var(--green-dark);color:#fff}
+@media (max-width:760px){.area,.header .btn{display:none}}
+
+/* ===== トップ（動画） ===== */
+.hero{position:relative;min-height:100vh;min-height:100svh;display:flex;flex-direction:column;justify-content:space-between;align-items:stretch;color:#fff;overflow:hidden;background:#F6F5F1}
+.hero video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;animation:fadeIn 3.5s ease-in-out 4.2s forwards}
+.hero .sp-video{display:none}
+@media (max-width:760px){.hero .pc-video{display:none}.hero .sp-video{display:block}}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(to bottom,rgba(0,0,0,.55),rgba(0,0,0,.05) 60%);opacity:0;animation:fadeIn 3.5s ease-in-out 4.2s forwards}
+.hero-inner{position:relative;z-index:1;width:100%;max-width:1320px;margin:0 auto;padding:clamp(120px,16vh,170px) 24px 0}
+/* 左下：おすすめプランの紹介（UMITOの地域紹介の形） */
+.feature{position:relative;z-index:1;width:100%;max-width:1320px;margin:40px auto 0;padding:0 24px clamp(48px,8vh,80px);color:#fff;opacity:0;animation:fadeIn 2.2s ease 6.4s forwards;text-shadow:0 2px 14px rgba(0,0,0,.35)}
+.feature .tag{display:inline-block;margin:0 0 16px;padding:0 28px 6px;border-bottom:1px solid rgba(255,255,255,.85);font-family:'Cormorant Garamond',serif;font-size:clamp(16px,1.6vw,22px);letter-spacing:.08em}
+.feature .name{margin:0 0 14px;font-family:'Cormorant Garamond',serif;font-weight:400;font-size:clamp(40px,6.2vw,84px);line-height:1.05;letter-spacing:.02em}
+.feature .name i,.feature .tag i{font-style:italic}
+.feature .sub-ja{margin:16px 0 10px;font-family:'Shippori Mincho',serif;font-weight:500;font-size:clamp(15px,1.5vw,20px);letter-spacing:.16em;line-height:1.8}
+.feature .copy{margin:0 0 24px;font-family:'Shippori Mincho',serif;font-size:clamp(14px,1.3vw,18px);letter-spacing:.18em;line-height:2}
+.feature .more{display:inline-block;padding:12px 30px;border:1px solid rgba(255,255,255,.9);color:#fff;text-decoration:none;font-family:'Cormorant Garamond',serif;font-size:18px;letter-spacing:.12em;transition:background .3s,color .3s}
+.feature .more:hover{background:#fff;color:var(--ink);text-shadow:none}
+@media (max-width:760px){.feature{padding-bottom:96px}.feature .copy{letter-spacing:.1em}}
+.hero p.lead-en{margin:0 0 8px;font-size:13px;letter-spacing:.2em}
+.hero .h1-pre{display:flex;align-items:center;gap:14px;margin:0 0 clamp(14px,1.8vw,22px);font-family:'Shippori Mincho',serif;font-weight:500;font-size:clamp(18px,2vw,24px);letter-spacing:.4em;color:var(--ink);animation:textIn 3.2s cubic-bezier(.25,.6,.3,1) .6s both,toWhite 3.5s ease-in-out 4.2s forwards}
+.hero .h1-pre::after{content:"";width:48px;height:1px;background:currentColor;opacity:.8}
+.hero h1{margin:0;font-family:'Shippori Mincho',serif;font-weight:600;letter-spacing:.12em;color:var(--ink);animation:textIn 3.2s cubic-bezier(.25,.6,.3,1) .6s both,toWhite 3.5s ease-in-out 4.2s forwards;font-size:clamp(32px,5vw,52px)}
+.intro{background:#F7F6F2;text-align:center;padding:clamp(96px,14vw,160px) 0 clamp(72px,10vw,120px)}
+.intro .lead{margin:0 auto clamp(40px,5vw,56px);font-family:'Shippori Mincho',serif;font-weight:500;letter-spacing:.15em;font-size:clamp(18px,2.1vw,24px);line-height:2.1;color:var(--ink)}
+.works{margin:clamp(180px,22vw,300px) 0 0;text-align:left}
+.works-head{text-align:center;margin-bottom:clamp(20px,2.5vw,28px)}
+.works-en{margin:0 0 14px;font-family:'Cormorant Garamond',serif;font-style:italic;font-size:clamp(22px,2.4vw,30px);letter-spacing:.18em;color:#9A7B3C}
+.works-ja{margin:0;font-family:'Shippori Mincho',serif;font-size:clamp(14px,1.4vw,16px);letter-spacing:.3em;color:#555}
+.works-stage{position:relative;max-width:1180px;margin:0 auto;width:calc(100% - 48px);display:grid}
+.wk-slide{grid-area:1/1;margin:0;opacity:0;visibility:hidden;transition:opacity 1.4s ease,visibility 1.4s}
+.wk-slide.on{opacity:1;visibility:visible}
+.wk-pic{aspect-ratio:2.07/1;overflow:hidden;background:#1F2A22}
+.wk-img{width:100%;height:100%;display:flex;align-items:center;justify-content:center;color:rgba(255,255,255,.75);font-size:14px;letter-spacing:.14em;transform:scale(1.06);transition:transform 7s linear}
+.wk-slide.on .wk-img{transform:scale(1)}
+.wk-img.t1{background:linear-gradient(135deg,#6E8A6A,#2F4A35)}.wk-img.t2{background:linear-gradient(135deg,#8A9A7A,#3E5440)}.wk-img.t3{background:linear-gradient(135deg,#5E7C66,#25392B)}.wk-img.t4{background:linear-gradient(135deg,#7D9478,#34503A)}.wk-img.t5{background:linear-gradient(135deg,#678468,#2A4130)}
+.wk-slide figcaption{padding:clamp(24px,3vw,36px) clamp(8px,4vw,56px) 0;display:flex;flex-direction:column;gap:6px;text-align:left}
+.works .wk-no{margin:0;font-family:'Cormorant Garamond',serif;font-style:italic;font-size:clamp(32px,4.5vw,52px);letter-spacing:.04em;line-height:1.1;color:var(--ink)}
+.wk-place{font-family:'Shippori Mincho',serif;font-size:clamp(15px,1.7vw,20px);letter-spacing:.18em;color:var(--ink)}
+.wk-what{font-family:'Shippori Mincho',serif;font-size:clamp(12px,1.2vw,14px);letter-spacing:.14em;color:#666}
+.works-ui{max-width:1180px;width:calc(100% - 48px);margin:clamp(24px,3vw,36px) auto 0;padding:0 clamp(8px,4vw,56px);box-sizing:border-box;display:flex;align-items:center;gap:18px;color:var(--ink)}
+.wk-count{font-family:'Cormorant Garamond',serif;font-size:15px;letter-spacing:.12em;white-space:nowrap}
+.wk-count b{font-weight:500;font-size:20px}
+.wk-bar{flex:1;height:1px;background:#D8D2C2;position:relative;overflow:hidden}
+.wk-bar i{position:absolute;left:0;top:0;bottom:0;width:0;background:#B8934A}
+.wk-bar i.run{animation:wkbar 6s linear forwards}
+@keyframes wkbar{from{width:0}to{width:100%}}
+.wk-arrow{background:none;border:1px solid #9A9A9A;color:var(--ink);width:40px;height:40px;border-radius:50%;font-family:'Cormorant Garamond',serif;font-size:18px;cursor:pointer;transition:background .3s}
+.wk-arrow:hover{background:#EDEAE2}
+@media(max-width:600px){.wk-arrow{width:34px;height:34px}}
+.story{max-width:1180px;margin:clamp(180px,22vw,300px) auto 0;padding:0 24px;text-align:left}
+.st-row{display:grid;grid-template-columns:1.05fr 1fr;gap:clamp(40px,7vw,110px);align-items:center}
+.st-row+.st-row{margin-top:clamp(100px,12vw,170px)}
+.st-row.rev .st-pics{order:2}
+.st-pics{position:relative}
+.st-pic{display:flex;align-items:center;justify-content:center;color:rgba(255,255,255,.8);font-size:13px;letter-spacing:.12em;text-align:center;padding:12px}
+.st-pic.big{aspect-ratio:4/5;width:82%;background:linear-gradient(160deg,#7A8F72,#2C4232)}
+.st-pic.small{position:absolute;right:0;bottom:-12%;width:46%;aspect-ratio:1/1;background:linear-gradient(160deg,#9DB08F,#4A6346);outline:1px solid #B8934A;outline-offset:10px;box-shadow:0 24px 50px rgba(0,0,0,.18)}
+.st-pic.wide{aspect-ratio:3/2;background:linear-gradient(160deg,#6F8668,#2A3E2F)}
+.st-sub{margin:0 0 clamp(24px,3vw,36px);font-family:'Shippori Mincho',serif;font-weight:500;font-size:clamp(17px,1.9vw,22px);letter-spacing:.14em;line-height:2;color:#7A6230;padding-left:18px;border-left:1px solid #B8934A}
+.st-num{position:absolute;left:-.1em;top:-1.1em;margin:0;font-family:'Cormorant Garamond',serif;font-style:italic;font-size:clamp(40px,6vw,80px);color:rgba(184,147,74,.35);letter-spacing:.04em;line-height:1}
+.st-en{margin:0 0 18px;font-family:'Cormorant Garamond',serif;font-style:italic;font-size:clamp(22px,2.4vw,30px);letter-spacing:.18em;color:#9A7B3C}
+.st-ttl{margin:0 0 clamp(28px,3vw,40px);font-family:'Shippori Mincho',serif;font-weight:500;font-size:clamp(21px,2.4vw,30px);letter-spacing:.14em;line-height:2;color:var(--ink)}
+.st-p{margin:0 0 1.6em;font-family:'Shippori Mincho',serif;font-size:clamp(14px,1.3vw,16px);letter-spacing:.1em;line-height:2.4;color:#33402F}
+.st-sign{margin:clamp(28px,3vw,40px) 0 0;padding-top:24px;border-top:1px solid #D8D2C2;font-family:'Cormorant Garamond','Shippori Mincho',serif;font-size:16px;letter-spacing:.2em;color:#555}
+.st-sign i{color:#9A7B3C}
+.rv{opacity:0;transform:translateY(40px);transition:opacity 1.4s ease,transform 1.4s cubic-bezier(.2,.7,.2,1)}
+.st-text.rv{transition-delay:.35s}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}}
+@media(max-width:760px){.st-row:first-child{display:flex;flex-direction:column;align-items:stretch;gap:0}.st-row:first-child .st-text{display:contents}.st-row:first-child .st-en{order:-2}.st-row:first-child .st-ttl{order:-1}.st-row:first-child .st-pics{order:0;margin-bottom:96px}.st-row:first-child .st-p{order:1}.st-pic.small{right:12px}.st-row{grid-template-columns:1fr;gap:72px}.st-row.rev .st-pics{order:0}.st-pic.big{width:78%}.st-p{letter-spacing:.06em}.st-num{top:-.9em}}
+.intro-cta{margin-top:clamp(72px,9vw,112px);padding-top:clamp(48px,6vw,64px);border-top:1px solid var(--line);max-width:720px;margin-left:auto;margin-right:auto}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center;justify-content:center}
+.price{font-size:15px}
+.cta-note{margin:0 auto 16px;max-width:640px;font-size:15px;color:var(--green);background:var(--pale);padding:12px 16px}
+.flow-note{margin:6px 0 0;font-size:14px;color:var(--green);background:var(--pale);padding:12px 14px;line-height:1.7}
+
+/* ===== カード類 ===== */
+.box{background:#fff;padding:24px;border:1px solid var(--line)}
+/* こんな週末を：深い緑の帯で目立たせ、動画フレーム3つを並べる */
+.weekend{background:#14291C;color:#fff;padding:clamp(96px,13vw,160px) 0}
+.merits{padding:clamp(180px,20vw,300px) 0 clamp(96px,11vw,150px);background:#F7F6F2}
+.mr-head{text-align:center;margin-bottom:clamp(40px,4.5vw,56px)}
+.mr-en{margin:0 0 22px;font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:400;font-size:clamp(20px,2vw,26px);letter-spacing:.18em;color:#9A7B3C}
+.mr-ja{margin:0;font-family:'Shippori Mincho',serif;font-weight:400;font-size:clamp(24px,2.8vw,34px);letter-spacing:.22em;line-height:2.1;color:#1F2A22}
+.mr-line{display:block;width:48px;height:1px;background:#B8934A;margin:28px auto 0}
+.voice{padding:clamp(110px,13vw,180px) 0 clamp(96px,11vw,150px);background:#F4F3EF;overflow:hidden}
+.ov-head{text-align:center;margin-bottom:clamp(56px,7vw,88px)}
+.ov-title{margin:0;font-family:'Cormorant Garamond',serif;font-weight:400;font-size:clamp(64px,11vw,128px);line-height:.95;letter-spacing:.01em;color:#1A1A1A}
+.ov-title i{font-style:italic}
+.ov-sub{margin:28px 0 0;font-family:'Shippori Mincho',serif;letter-spacing:.3em;font-size:14px;color:#6b6b6b}
+.ov-track{display:flex;gap:clamp(12px,2vw,28px);overflow-x:auto;scroll-snap-type:x mandatory;padding:0 calc((100vw - min(760px,88vw))/2);scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.ov-track::-webkit-scrollbar{display:none}
+.ov-card{flex:0 0 min(760px,88vw);scroll-snap-align:center}
+.ov-img{aspect-ratio:3/2;background:linear-gradient(135deg,#cfd8cc,#9fb39a);display:flex;align-items:center;justify-content:center;color:#fff;font-size:14px;letter-spacing:.1em}
+.ov-body{padding:clamp(28px,4vw,44px) clamp(4px,1vw,8px) 0}
+.ov-body h3{margin:0 0 22px;font-family:'Shippori Mincho',serif;font-weight:500;font-size:clamp(19px,2.2vw,24px);letter-spacing:.14em;line-height:1.9;color:#1A1A1A}
+.ov-who{margin:0 0 6px;font-family:'Shippori Mincho',serif;letter-spacing:.18em;font-size:15px;color:#333}
+.ov-at{margin:0;font-family:'Shippori Mincho',serif;letter-spacing:.18em;font-size:15px;color:#333}
+.ov-at i{font-family:'Cormorant Garamond',serif;font-size:20px;color:#9A7B3C;margin-right:6px}
+.ov-nav{display:flex;align-items:center;justify-content:center;gap:clamp(36px,6vw,72px);margin-top:clamp(40px,5vw,56px)}
+.ov-arrow{background:none;border:0;font-family:'Cormorant Garamond',serif;font-size:30px;color:#333;cursor:pointer;padding:4px 10px}
+.ov-dots{display:flex;gap:14px}
+.ov-dots span{width:7px;height:7px;border-radius:50%;background:#c9c9c9}
+.ov-dots span.on{background:#B8934A}
+.ov-cta{display:flex;flex-wrap:wrap;justify-content:center;gap:18px;margin:clamp(72px,9vw,110px) auto 0;padding:0 20px;max-width:900px}
+.ov-btn{flex:1 1 340px;max-width:420px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;min-height:84px;padding:16px 20px;font-family:'Shippori Mincho',serif;letter-spacing:.12em;font-size:16px;line-height:1.6;text-decoration:none;transition:opacity .2s}
+.ov-btn:hover{opacity:.85}
+.ov-btn small{display:inline-block;font-size:12px;letter-spacing:.2em;margin-bottom:4px;padding:2px 12px;border:1px solid currentColor}
+.ov-btn-free{background:#1F3A2A;color:#fff}
+.ov-btn-free small{color:#D9BE85}
+.ov-btn-line{background:#fff;color:#1A1A1A;border:1px solid #1A1A1A}
+.sp-br{display:none}
+@media(max-width:600px){.sp-br{display:inline}}
+.offer{position:relative;overflow:hidden;padding:clamp(80px,10vw,130px) 0;background:#0F1D14}
+.of-bg{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:space-between;gap:14px;opacity:.55}
+.of-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(15,29,20,.55),rgba(15,29,20,.35) 40%,rgba(15,29,20,.8))}
+.of-row{overflow:hidden}
+.of-belt{display:flex;gap:14px;width:max-content;animation:ofmove 70s linear infinite}
+.of-row.r2 .of-belt{animation-duration:90s;margin-left:-200px}
+.of-row.r3 .of-belt{animation-duration:80s;margin-left:-90px}
+.of-row.r4 .of-belt{animation-duration:100s;margin-left:-260px}
+.of-belt img{width:clamp(180px,20vw,270px);aspect-ratio:3/2;object-fit:cover;display:block}
+@keyframes ofmove{from{transform:translateX(-50%)}to{transform:translateX(0)}}
+@media (prefers-reduced-motion:reduce){.of-belt{animation:none}}
+.of-inner{position:relative;z-index:1;max-width:1180px;margin:0 auto;padding:0 24px;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:clamp(32px,5vw,64px)}
+.of-panel{flex:0 1 520px;max-width:520px;text-align:center;background:rgba(247,246,242,.97);color:#1F2A22;padding:clamp(32px,4vw,48px)}
+.of-tag{display:inline-block;margin:0 0 18px;padding:4px 14px;border:1px solid #B8934A;color:#9A7B3C;font-family:'Shippori Mincho',serif;font-size:13px;letter-spacing:.24em}
+.of-ttl{margin:0 0 20px;font-family:'Shippori Mincho',serif;font-weight:500;font-size:clamp(22px,2.4vw,28px);letter-spacing:.12em;line-height:1.8}
+.of-txt{margin:0 0 18px;font-size:15px;line-height:1.9}
+.of-list{list-style:none;margin:0 auto 28px;padding:0;font-size:14px;text-align:left;max-width:340px}
+.of-list li{padding:8px 0 8px 22px;border-bottom:1px solid #E2DED3;position:relative}
+.of-list li::before{content:"";position:absolute;left:4px;top:50%;width:8px;height:8px;border-radius:50%;background:#B8934A;transform:translateY(-50%)}
+.of-btn{display:flex;justify-content:center;gap:12px;align-items:center;padding:20px 24px;background:#1F3A2A;color:#fff;text-decoration:none;font-family:'Shippori Mincho',serif;font-size:16px;letter-spacing:.12em;transition:background .25s}
+.of-free{font-style:normal;font-family:'Noto Sans JP',sans-serif;font-size:12px;font-weight:700;letter-spacing:.1em;background:#B8934A;color:#fff;padding:3px 10px;border-radius:2px;line-height:1.4}
+.of-btn:hover .of-free{background:#1F3A2A}
+.of-btn:hover{background:#9A7B3C}
+.of-btn span{font-family:'Cormorant Garamond',serif;font-size:22px}
+.of-note{margin:16px 0 0;font-size:12px;color:#6b6b6b;line-height:1.7}
+@media(max-width:600px){.offer{padding:110px 0}.of-inner{padding:0 44px}.of-panel{padding:26px 20px 22px;background:rgba(247,246,242,.93)}.of-tag{font-size:11px;padding:3px 10px;margin-bottom:12px}.of-ttl{font-size:18px;letter-spacing:.08em;line-height:1.7;margin-bottom:12px}.of-txt{font-size:13px;line-height:1.8;margin-bottom:12px;text-align:left}.of-list{font-size:12.5px;margin-bottom:18px}.of-list li{padding:5px 0 5px 18px}.of-btn{font-size:13.5px;letter-spacing:.02em;padding:14px 10px;gap:8px;white-space:nowrap}.of-free{font-size:11px;padding:2px 7px}.of-btn span{font-size:18px}.of-note{font-size:10.5px;margin-top:10px}.of-belt img{width:150px}.of-bg{gap:10px}.of-bg::after{background:rgba(15,29,20,.35)}.of-bg{opacity:.8}}
+.wk-head{text-align:center;margin-bottom:clamp(56px,7vw,88px)}
+.wk-en{margin:0 0 14px;font-family:'Cormorant Garamond',serif;font-size:clamp(18px,1.8vw,22px);letter-spacing:.14em;color:var(--gold-light)}
+.wk-ja{margin:0;font-family:'Shippori Mincho',serif;font-weight:500;font-size:clamp(26px,3.6vw,42px);letter-spacing:.16em;line-height:1.8}
+.wk-line{display:block;width:56px;height:1px;background:var(--gold-light);margin:32px auto 0}
+.wk-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,40px)}
+.wk-item{margin:0}
+.vframe{position:relative;aspect-ratio:4/5;background:#203A2A;border:1px solid rgba(217,192,138,.35);overflow:hidden}
+.vframe video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity 1s}
+.vframe.ready video{opacity:1}
+.vf-ph{position:absolute;inset:0 0 35% 0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;color:rgba(255,255,255,.6);font-size:13px;letter-spacing:.08em;text-align:center;padding:16px}
+.wk-item figcaption{position:absolute;left:0;right:0;bottom:0;z-index:2;padding:72px 18px 26px;background:linear-gradient(to top,rgba(10,22,15,.82),rgba(10,22,15,0));text-shadow:0 1px 10px rgba(0,0,0,.4);font-family:'Shippori Mincho',serif;font-size:clamp(13px,1.2vw,15px);letter-spacing:.06em;line-height:2;text-align:center}
+.wk-no{display:block;margin-bottom:6px;font-family:'Cormorant Garamond',serif;font-size:20px;letter-spacing:.12em;color:var(--gold-light)}
+@media (max-width:760px){.wk-grid{grid-template-columns:1fr;max-width:420px;margin:0 auto;gap:56px}}
+.merit h3{margin:16px 0 8px;font-size:19px}
+.merit p{margin:0;color:var(--sub)}
+.merit .ph{height:180px}
+
+
+.plans{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;align-items:stretch}
+.plan{background:#fff;border:1px solid var(--line);padding:28px;display:flex;flex-direction:column;gap:10px}
+.plan.main{border:2px solid var(--green)}
+.plan p,.plan h3{margin:0}
+.plan .rank{font-size:13px;color:#5A5F5B}
+.plan .badge{font-size:13px;color:#fff;background:var(--green);align-self:flex-start;padding:2px 10px}
+.plan h3{font-size:22px}
+.plan .yen{font-size:26px;font-weight:700}
+.plan .yen span{font-size:13px;font-weight:400}
+.plan .size{color:var(--sub)}
+.plan .svc{font-size:13px;color:var(--sub)}
+@media (max-width:900px){.plans{grid-template-columns:1fr}}
+
+.reason{border-top:1px solid #B9B7AE;padding-top:16px}
+.reason h3{margin:0 0 6px;font-size:18px}
+.reason p{margin:0;color:var(--sub)}
+
+.case .ph{height:200px}
+.case p{margin:10px 0 0;font-size:14px}
+
+.flow{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}
+.flow li{background:#fff;border:1px solid var(--line);padding:18px}
+.flow b{color:var(--green)}
+@media (max-width:760px){.flow{grid-template-columns:1fr}}
+
+.faq{max-width:880px}
+.faq details{border-top:1px solid #B9B7AE;padding:16px 0}
+.faq details:last-child{border-bottom:1px solid #B9B7AE}
+.faq summary{font-weight:700;cursor:pointer}
+.faq p{margin:8px 0 0;color:var(--sub)}
+
+/* ===== フォーム ===== */
+.form-sec{background:#fff;border-top:1px solid var(--line)}
+.contact-sec{background:var(--bg)}
+.tel-big{text-align:center;background:#fff;border:1px solid var(--line);padding:24px 16px;margin:24px 0 8px}
+.tel-label{margin:0;font-size:14px;letter-spacing:.1em;color:var(--sub)}
+.tel-num{display:inline-block;margin:4px 0;font-family:'Cormorant Garamond',serif;font-size:clamp(40px,6vw,54px);font-weight:500;letter-spacing:.06em;color:var(--green);text-decoration:none;line-height:1.2;white-space:nowrap}
+.tel-hours{margin:0;font-size:14px;color:var(--sub)}
+.or-line{display:flex;align-items:center;gap:12px;margin:32px 0 20px;font-size:14px;color:var(--sub)}
+.or-line::before,.or-line::after{content:"";flex:1;height:1px;background:var(--line)}
+.choice{border:0;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px 20px}
+.choice legend{font-weight:500;margin-bottom:6px;padding:0;width:100%}
+form label:not(.agree){display:grid;grid-template-columns:auto 1fr;align-items:center;column-gap:8px;row-gap:6px}
+form label>input,form label>select,form label>textarea{grid-column:1/-1}
+.req{justify-self:start;margin-left:0!important}
+.choice legend .req{margin-left:8px!important}
+.choice label{display:flex!important;flex-direction:row!important;align-items:center;gap:8px!important;font-weight:400!important}
+form textarea{padding:12px;border:1px solid #B9B7AE;font-size:16px;font-family:inherit;resize:vertical}
+.form-wrap{max-width:720px;margin:0 auto;padding:0 24px}
+.form-wrap .h2{text-align:center;margin-bottom:8px}
+.form-sub{margin:0 0 8px;text-align:center;color:var(--sub)}
+.sms-note{margin:0 0 28px;text-align:center;font-size:14px;color:var(--green);background:var(--pale);padding:10px 14px}
+form{display:flex;flex-direction:column;gap:14px}
+form label{display:flex;flex-direction:column;gap:4px;font-weight:500}
+form input[type=text],form input[type=email],form input[type=tel],form select{padding:12px;border:1px solid #B9B7AE;font-size:16px;font-family:inherit;background:#fff}
+form input[type=file]{padding:12px;border:1px dashed #B9B7AE;font-size:14px}
+.req{font-size:12px;color:#fff;background:#9B3B2E;padding:1px 6px;margin-left:6px;font-weight:400}
+.agree{flex-direction:row !important;gap:8px !important;align-items:flex-start;font-size:14px;font-weight:400 !important}
+.agree input{margin-top:6px}
+form .btn{width:100%;margin-top:8px}
+
+.footer{background:var(--ink);color:#C9CFCA;padding:32px 24px;font-size:13px;text-align:center}
+.footer a{color:#C9CFCA}
+
+/* スマホ下部の固定ボタン */
+.fixed-cta{display:none}
+@media (max-width:760px){
+  .fixed-cta{animation:fadeIn 1.6s ease 7s both;display:grid;grid-template-columns:1fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:30;background:#fff;border-top:1px solid var(--line);padding:8px 8px calc(8px + env(safe-area-inset-bottom));gap:6px}
+  .fixed-cta a{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;text-decoration:none;padding:10px 6px;font-weight:700;font-size:14px;line-height:1.35;border-radius:4px}
+  .fixed-cta .f-form{grid-column:1/-1;background:#1F3A2A;color:#fff;padding:9px 8px}
+  .fixed-cta .f-form small{font-size:11px;font-weight:500;letter-spacing:.12em;color:#D9BE85}
+  .fixed-cta .f-tel{border:1px solid var(--green);color:var(--green)}
+  .fixed-cta .f-contact{border:1px solid var(--ink);color:var(--ink)}
+  body{padding-bottom:120px}
+}
+</style>
+</head>
+<body>
+
+<header class="header">
+  <div class="wrap">
+    <a class="logo" href="#top">THE PRIVATE GREEN</a>
+    <div class="header-right">
+      <span class="area">施工エリア：東京・埼玉・神奈川・千葉・茨城・栃木・群馬</span>
+      <a class="tel" href="tel:0368333394">TEL 03-6833-3394<small>受付 9:00〜17:00</small></a>
+      <a class="btn" href="#contact">お問い合わせ・ご相談</a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- ===== トップ：生成AIのゴルフ動画 =====
+     hero-pc.mp4（横長 16:9）と hero-sp.mp4（縦長 9:16）を同じフォルダに置いてください。
+     poster はスマホの省電力モードなどで動画が再生されないときに表示される静止画です。 -->
+<section class="hero" aria-label="メインビジュアル">
+  <video class="pc-video" autoplay muted loop playsinline preload="metadata" poster="hero-poster.jpg">
+    <source src="hero-pc.mp4" type="video/mp4">
+  </video>
+  <video class="sp-video" autoplay muted loop playsinline preload="metadata" poster="hero-poster-sp.jpg">
+    <source src="hero-sp.mp4" type="video/mp4">
+  </video>
+  <div class="hero-inner">
+    <p class="h1-pre">人工芝で造る</p>
+    <h1>我が家のお庭が、<br><span class="nb">アプローチ＆</span><span class="nb">パター場になる。</span></h1>
+  </div>
+  <div class="feature">
+    <p class="tag">Evergreen, <i>All Year Round.</i></p>
+    <p class="copy">砲台グリーンへアプローチショット、そしてパターでカップを狙う。<br>週末のお庭が、一番熱い3つのコースになる。</p>
+  </div>
+</section>
+
+<section class="intro">
+  <div class="wrap">
+    <p class="lead">庭に出れば、<br>そこはあなただけのグリーン。</p>
+    <p class="lead">アプローチからパットまで、<br>本当に打てる。</p>
+    <p class="lead">友人と勝負して、<br>子どもと笑って、<br>ひとりで腕を磨く。</p>
+  </div>
+  <div class="story">
+    <div class="st-row">
+      <div class="st-pics rv">
+        <div class="st-pic big"><span>[職人が人工芝を張る手元の写真]</span></div>
+        <div class="st-pic small"><span>[パター用人工芝のアップ]</span></div>
+      </div>
+      <div class="st-text rv">
+        <p class="st-en">Our Story</p>
+        <h2 class="st-ttl">人工芝で、<br>ゴルフ場をつくってきました。</h2>
+        <p class="st-p">私たちは、人工芝の施工を専門に手がけてきた会社です。ご自宅のお庭のパターゴルフから、ゴルフ練習場の人工芝工事などの施設まで。人工芝には、強度が高く長期間長持ちすること、ふわふわとした踏み心地、そして雑草も生えないメンテナンスフリーなど、良い面がたくさんあります。</p>
+      </div>
+    </div>
+    <div class="st-row rev">
+      <div class="st-pics rv">
+        <p class="st-sub">だから、10年先まで使い続けられる<br>パター場を、ご自宅に工事できます。</p>
+        <div class="st-pic wide"><span>[下地づくり・傾斜をつくる施工風景]</span></div>
+      </div>
+      <div class="st-text rv">
+        <p class="st-p">下地工事から人工芝の仕上げまで、すべて自社の職人が一貫して施工します。水はけと平らさを整えた下地に傾斜をつくり、パター専用の人工芝を張り上げます。</p>
+        <p class="st-p">芝刈りも、水やりも、雑草取りもいりません。手間をかけることなく、いつでも打てるグリーンが、ずっとお庭にあり続けます。</p>
+        <p class="st-sign"><span class="nb">THE PRIVATE GREEN <i>by</i></span> <span class="nb">日本人工芝計画</span></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== こんな週末を（3つの使い方：動画フレーム） =====
+     動画ができたら scene-friends.mp4 / scene-family.mp4 / scene-morning.mp4 を同じフォルダに置くと自動で再生されます（縦長 4:5 推奨・音声なし・5〜8秒）。 -->
+<section class="weekend">
+  <div class="wrap">
+    <div class="wk-head">
+      <p class="wk-en">Imagine Your Weekend</p>
+      <h2 class="wk-ja">こんな週末を、<br>想像してみてください。</h2>
+      <span class="wk-line" aria-hidden="true"></span>
+    </div>
+    <div class="wk-grid">
+      <figure class="wk-item">
+        <div class="vframe">
+          <span class="vf-ph"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="M10 8l6 4-6 4z"></path></svg>動画：友人とアプローチ勝負</span>
+          <video autoplay muted loop playsinline preload="metadata"><source src="scene-friends.mp4" type="video/mp4"></video>
+          <figcaption><span class="wk-no">With Friends</span>友人を呼んで、<br>アプローチからパターまで真剣勝負。<br>負けた人が、今夜のワインを開ける。</figcaption>
+        </div>
+      </figure>
+      <figure class="wk-item">
+        <div class="vframe">
+          <span class="vf-ph"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="M10 8l6 4-6 4z"></path></svg>動画：息子とパター対決</span>
+          <video autoplay muted loop playsinline preload="metadata"><source src="scene-family.mp4" type="video/mp4"></video>
+          <figcaption><span class="wk-no">With Family</span>息子とパター対決。<br>初めてのカップインを、<br>家族みんなで喜ぶ。</figcaption>
+        </div>
+      </figure>
+      <figure class="wk-item">
+        <div class="vframe">
+          <span class="vf-ph"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="M10 8l6 4-6 4z"></path></svg>動画：朝、ひとりでパター</span>
+          <video autoplay muted loop playsinline preload="metadata"><source src="scene-morning.mp4" type="video/mp4"></video>
+          <figcaption><span class="wk-no">On Your Own</span>休日の朝、コーヒー片手に<br>ひとり静かに練習を繰り返す。</figcaption>
+        </div>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="merits">
+  <div class="wrap">
+    <div class="mr-head"><p class="mr-en">Your Own Green</p><h2 class="mr-ja">本当に打てるから、<br>本気になれる。</h2><span class="mr-line"></span></div>
+    <div class="grid3">
+      <div class="merit"><div class="ph">[写真：友人とアプローチ勝負、カップインで盛り上がる]</div><h3>3つのミニコースで、<br>友人と本気で勝負できる</h3><p>打数を競えるコース設計。アプローチからカップインまで、1打で盛り上がる。</p></div>
+      <div class="merit"><div class="ph">[写真：砲台グリーンへのアプローチショット]</div><h3>本当に打てる、本物の手応え</h3><p>傾斜と砲台グリーンで、コースさながらのアプローチとパットが打てる。</p></div>
+      <div class="merit"><div class="ph">[写真：朝、ひとりでパターを転がす]</div><h3>もちろん、毎日の練習にも</h3><p>玄関を出ればグリーン。朝の5分で、週末のスコアが変わる。</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="offer" id="offer">
+  <div class="of-bg" aria-hidden="true"><div class="of-row r1"><div class="of-belt"><img src="img/mq1.jpg" alt="" loading="lazy"><img src="img/mq-sg-chip.jpg" alt="" loading="lazy"><img src="img/mq2.jpg" alt="" loading="lazy"><img src="img/mq-sg-flag.jpg" alt="" loading="lazy"><img src="img/mq3.jpg" alt="" loading="lazy"><img src="img/mq4.jpg" alt="" loading="lazy"><img src="img/mq-sg-ball.jpg" alt="" loading="lazy"><img src="img/mq5.jpg" alt="" loading="lazy"><img src="img/mq6.jpg" alt="" loading="lazy"><img src="img/mq-sg-man.jpg" alt="" loading="lazy"><img src="img/mq7.jpg" alt="" loading="lazy"><img src="img/mq8.jpg" alt="" loading="lazy"><img src="img/mq1.jpg" alt="" loading="lazy"><img src="img/mq-sg-chip.jpg" alt="" loading="lazy"><img src="img/mq2.jpg" alt="" loading="lazy"><img src="img/mq-sg-flag.jpg" alt="" loading="lazy"><img src="img/mq3.jpg" alt="" loading="lazy"><img src="img/mq4.jpg" alt="" loading="lazy"><img src="img/mq-sg-ball.jpg" alt="" loading="lazy"><img src="img/mq5.jpg" alt="" loading="lazy"><img src="img/mq6.jpg" alt="" loading="lazy"><img src="img/mq-sg-man.jpg" alt="" loading="lazy"><img src="img/mq7.jpg" alt="" loading="lazy"><img src="img/mq8.jpg" alt="" loading="lazy"></div></div><div class="of-row r2"><div class="of-belt"><img src="img/mq1.jpg" alt="" loading="lazy"><img src="img/mq-sg-chip.jpg" alt="" loading="lazy"><img src="img/mq2.jpg" alt="" loading="lazy"><img src="img/mq-sg-flag.jpg" alt="" loading="lazy"><img src="img/mq3.jpg" alt="" loading="lazy"><img src="img/mq4.jpg" alt="" loading="lazy"><img src="img/mq-sg-ball.jpg" alt="" loading="lazy"><img src="img/mq5.jpg" alt="" loading="lazy"><img src="img/mq6.jpg" alt="" loading="lazy"><img src="img/mq-sg-man.jpg" alt="" loading="lazy"><img src="img/mq7.jpg" alt="" loading="lazy"><img src="img/mq8.jpg" alt="" loading="lazy"><img src="img/mq1.jpg" alt="" loading="lazy"><img src="img/mq-sg-chip.jpg" alt="" loading="lazy"><img src="img/mq2.jpg" alt="" loading="lazy"><img src="img/mq-sg-flag.jpg" alt="" loading="lazy"><img src="img/mq3.jpg" alt="" loading="lazy"><img src="img/mq4.jpg" alt="" loading="lazy"><img src="img/mq-sg-ball.jpg" alt="" loading="lazy"><img src="img/mq5.jpg" alt="" loading="lazy"><img src="img/mq6.jpg" alt="" loading="lazy"><img src="img/mq-sg-man.jpg" alt="" loading="lazy"><img src="img/mq7.jpg" alt="" loading="lazy"><img src="img/mq8.jpg" alt="" loading="lazy"></div></div><div class="of-row r3"><div class="of-belt"><img src="img/mq1.jpg" alt="" loading="lazy"><img src="img/mq-sg-chip.jpg" alt="" loading="lazy"><img src="img/mq2.jpg" alt="" loading="lazy"><img src="img/mq-sg-flag.jpg" alt="" loading="lazy"><img src="img/mq3.jpg" alt="" loading="lazy"><img src="img/mq4.jpg" alt="" loading="lazy"><img src="img/mq-sg-ball.jpg" alt="" loading="lazy"><img src="img/mq5.jpg" alt="" loading="lazy"><img src="img/mq6.jpg" alt="" loading="lazy"><img src="img/mq-sg-man.jpg" alt="" loading="lazy"><img src="img/mq7.jpg" alt="" loading="lazy"><img src="img/mq8.jpg" alt="" loading="lazy"><img src="img/mq1.jpg" alt="" loading="lazy"><img src="img/mq-sg-chip.jpg" alt="" loading="lazy"><img src="img/mq2.jpg" alt="" loading="lazy"><img src="img/mq-sg-flag.jpg" alt="" loading="lazy"><img src="img/mq3.jpg" alt="" loading="lazy"><img src="img/mq4.jpg" alt="" loading="lazy"><img src="img/mq-sg-ball.jpg" alt="" loading="lazy"><img src="img/mq5.jpg" alt="" loading="lazy"><img src="img/mq6.jpg" alt="" loading="lazy"><img src="img/mq-sg-man.jpg" alt="" loading="lazy"><img src="img/mq7.jpg" alt="" loading="lazy"><img src="img/mq8.jpg" alt="" loading="lazy"></div></div><div class="of-row r4"><div class="of-belt"><img src="img/mq1.jpg" alt="" loading="lazy"><img src="img/mq-sg-chip.jpg" alt="" loading="lazy"><img src="img/mq2.jpg" alt="" loading="lazy"><img src="img/mq-sg-flag.jpg" alt="" loading="lazy"><img src="img/mq3.jpg" alt="" loading="lazy"><img src="img/mq4.jpg" alt="" loading="lazy"><img src="img/mq-sg-ball.jpg" alt="" loading="lazy"><img src="img/mq5.jpg" alt="" loading="lazy"><img src="img/mq6.jpg" alt="" loading="lazy"><img src="img/mq-sg-man.jpg" alt="" loading="lazy"><img src="img/mq7.jpg" alt="" loading="lazy"><img src="img/mq8.jpg" alt="" loading="lazy"><img src="img/mq1.jpg" alt="" loading="lazy"><img src="img/mq-sg-chip.jpg" alt="" loading="lazy"><img src="img/mq2.jpg" alt="" loading="lazy"><img src="img/mq-sg-flag.jpg" alt="" loading="lazy"><img src="img/mq3.jpg" alt="" loading="lazy"><img src="img/mq4.jpg" alt="" loading="lazy"><img src="img/mq-sg-ball.jpg" alt="" loading="lazy"><img src="img/mq5.jpg" alt="" loading="lazy"><img src="img/mq6.jpg" alt="" loading="lazy"><img src="img/mq-sg-man.jpg" alt="" loading="lazy"><img src="img/mq7.jpg" alt="" loading="lazy"><img src="img/mq8.jpg" alt="" loading="lazy"></div></div></div>
+  <div class="of-inner">
+    <div class="of-panel">
+      <p class="of-tag">期間限定・無料特典</p>
+      <h2 class="of-ttl">お庭の完成動画を、<br>無料でお作りします。</h2>
+      <p class="of-txt">お庭の写真を2枚送るだけで、パターグリーンとアプローチを施工した完成イメージを動画にしてお送りいたします。</p>
+      <ul class="of-list"><li>写真2枚を送るだけ</li><li>費用は一切かかりません</li><li>ご希望の方のみ、無料で訪問見積もり</li></ul>
+      <a class="of-btn" href="#form"><em class="of-free">無料</em>完成イメージ動画を依頼する<span>→</span></a>
+      <p class="of-note">※動画はAIで作成したイメージです。正式なプランは現地調査の後にご提案します。</p>
+    </div>
+  </div>
+</section>
+
+<section id="plans">
+  <div class="wrap" style="max-width:1180px">
+    <h2 class="h2" style="text-align:center;margin-bottom:8px">3つのプラン</h2>
+    <p style="margin:0 0 32px;text-align:center;color:var(--sub)">お庭の広さと、どう遊びたいかに合わせて、一式でご提案します。</p>
+    <div class="plans">
+      <div class="plan">
+        <p class="rank">入門</p>
+        <h3>PUTTING LOUNGE</h3>
+        <p class="yen">80〜100万円<span>（税抜）</span></p>
+        <p class="size">目安の広さ 15〜40㎡</p>
+        <p>まずは我が家にグリーンを。パターと寄せを楽しめる庭。長方形のパター＆アプローチグリーン、傾斜づくり、カップ2つ。</p>
+        <p class="svc">イメージ図面でご提案／施工後の点検2回</p>
+      </div>
+      <div class="plan main">
+        <p class="badge">いちばん選ばれています</p>
+        <h3>SHORT GAME GARDEN</h3>
+        <p class="yen">120〜160万円<span>（税抜）</span></p>
+        <p class="size">目安の広さ 30〜45㎡</p>
+        <p>友人や家族と打数を競える3コース。オーダーメイド形状のグリーンと砲台グリーンで、ランニングアプローチや左足上がりまで実戦的に。カップ3つ。</p>
+        <p class="svc">実戦想定のレイアウト設計／施工後6年保証</p>
+      </div>
+      <div class="plan">
+        <p class="rank">最上位</p>
+        <h3>PRIVATE COURSE</h3>
+        <p class="yen">400万円〜<span>（税抜）</span></p>
+        <p class="size">目安の広さ 45㎡以上</p>
+        <p>自宅に、本格的なコースを。複数グリーン＋アプローチ＋練習打席。ナイター照明、植栽・外構と一体で設計。</p>
+        <p class="svc">役員が担当・デザイン監修／年1回点検／6年保証</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="voice" id="voice">
+  <div class="ov-head">
+    <h2 class="ov-title">Owner’s<br><i>Voice</i></h2>
+    <p class="ov-sub">オーナー様の声</p>
+  </div>
+  <div class="ov-track" id="ovTrack">
+      <article class="ov-card">
+        <div class="ov-img"><span>[お客様のお庭の写真 1]</span></div>
+        <div class="ov-body">
+          <h3>[お客様の声の見出し：例）週末、友人が自然と集まる庭になりました]</h3>
+          <p class="ov-who">[○様　40代 ／ ご職業]</p>
+          <p class="ov-at"><i>at</i> [地域]　SHORT GAME GARDEN</p>
+        </div>
+      </article>
+      <article class="ov-card">
+        <div class="ov-img"><span>[お客様のお庭の写真 2]</span></div>
+        <div class="ov-body">
+          <h3>[お客様の声の見出し：例）息子との勝負が、休日のいちばんの楽しみに]</h3>
+          <p class="ov-who">[○様　40代 ／ ご職業]</p>
+          <p class="ov-at"><i>at</i> [地域]　PUTTING LOUNGE</p>
+        </div>
+      </article>
+      <article class="ov-card">
+        <div class="ov-img"><span>[お客様のお庭の写真 3]</span></div>
+        <div class="ov-body">
+          <h3>[お客様の声の見出し：例）朝の10分の練習で、寄せの感覚が変わった]</h3>
+          <p class="ov-who">[○様　50代 ／ ご職業]</p>
+          <p class="ov-at"><i>at</i> [地域]　PRIVATE COURSE</p>
+        </div>
+      </article>
+  </div>
+  <div class="ov-nav">
+    <button class="ov-arrow" id="ovPrev" aria-label="前へ">&lt;</button>
+    <div class="ov-dots" id="ovDots"><span class="on"></span><span></span><span></span></div>
+    <button class="ov-arrow" id="ovNext" aria-label="次へ">&gt;</button>
+  </div>
+  <div class="ov-cta">
+    <a class="ov-btn ov-btn-free" href="#form"><small>期間限定・無料特典</small>お庭の完成イメージ動画を<br class="sp-br">無料でお作りします</a>
+    <a class="ov-btn ov-btn-line" href="#contact">お問い合わせ・ご相談</a>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2 class="h2">本当に打てる人工芝パターグリーンを<br class="sp-br">つくれる理由</h2>
+    <div class="grid2">
+      <div class="reason"><h3>01　パター専用の人工芝</h3><p>パター用13mm人工芝の施工実績多数。</p></div>
+      <div class="reason"><h3>02　傾斜とアンジュレーション</h3><p>フラットではなく、本物のグリーンのような傾斜を下地から造ります。</p></div>
+      <div class="reason"><h3>03　実戦を想定したレイアウト設計</h3><p>砲台グリーン、ランニングアプローチ、左足上がりのライなど、コースで差がつく場面を庭で再現できるよう設計します。</p></div>
+      <div class="reason"><h3>04　下請けなしの自社施工と6年保証</h3><p>下地工事から一貫して自社の職人が施工。</p></div>
+    </div>
+  </div>
+</section>
+
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <h2 class="h2">ご依頼の流れ</h2>
+    <ol class="flow">
+      <li><b>1</b><br>お庭の写真を送る</li>
+      <li><b>2</b><br>完成イメージ動画が届く（無料）</li>
+      <li><b>3</b><br>無料の訪問見積もり</li>
+      <li><b>4</b><br>施工（工期 [〇日]）</li>
+      <li><b>5</b><br>点検・保証</li>
+    </ol>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap faq">
+    <h2 class="h2">よくあるご質問</h2>
+    <details><summary>Q. 庭が狭くてもできますか？</summary><p>A. 15㎡からご提案できます。[回答]</p></details>
+    <details><summary>Q. 雨の日や冬でも使えますか？</summary><p>A. [回答]</p></details>
+    <details><summary>Q. お手入れは必要ですか？</summary><p>A. [回答]</p></details>
+    <details><summary>Q. 工期はどのくらいですか？</summary><p>A. [回答]</p></details>
+    <details><summary>Q. 対応エリアはどこですか？</summary><p>A. 東京・埼玉・神奈川・千葉・茨城・栃木・群馬です。</p></details>
+  </div>
+</section>
+
+<!-- ===== 申込みフォーム =====
+     action と method は、お使いのフォームサービス（送信先）に合わせて設定してください。
+     写真を受け取るため enctype="multipart/form-data" にしています。 -->
+<section id="form" class="form-sec">
+  <div class="form-wrap">
+    <h2 class="h2">無料で、お庭の完成動画を作ります</h2>
+    <p class="form-sub">ご希望の方には、無料の訪問見積もりも承ります。<br>お電話でのご相談：<a href="tel:0368333394"><b>03-6833-3394</b></a>（受付 9:00〜17:00）</p>
+    <p class="sms-note">※ご返信に時間がかかるケースがあるため、ご返信した際にはショートメールでお知らせします。</p>
+    <form action="#" method="post" enctype="multipart/form-data">
+      <label>お名前<span class="req">必須</span><input type="text" name="name" autocomplete="name" required></label>
+      <label>ご住所<span class="req">必須</span><input type="text" name="address" autocomplete="street-address" required></label>
+      <label>メールアドレス<span class="req">必須</span><input type="email" name="email" autocomplete="email" required></label>
+      <label>携帯電話番号（ショートメールでお知らせします）<span class="req">必須</span><input type="tel" name="mobile" autocomplete="tel" inputmode="tel" required></label>
+      <label>お庭の写真（2〜3枚）<span class="req">必須</span><input type="file" name="photos" accept="image/*" multiple required></label>
+      <label>お庭のおおよその広さ
+        <select name="size"><option>15㎡未満</option><option>15〜30㎡</option><option>30〜45㎡</option><option>45㎡以上</option><option>わからない</option></select>
+      </label>
+      <label>ご検討の時期
+        <select name="timing"><option>3か月以内</option><option>半年以内</option><option>1年以内</option><option>情報収集中</option></select>
+      </label>
+      <label class="agree"><input type="checkbox" name="agree" required>お届けする動画の二次利用（SNS投稿・他社への提示など）はしないことに同意します</label>
+      <p class="flow-note">①お庭の写真を2枚送る　→　②パターグリーンとアプローチを施工した完成イメージ動画を無料でお届け（AI作成）　→　③ご希望の方のみ、無料で訪問見積もり</p>
+      <button class="btn" type="submit">写真2枚で完成動画をお届け</button>
+    </form>
+  </div>
+</section>
+
+
+<!-- ===== ご相談・無料訪問見積もりフォーム（写真なし） =====
+     action と method は、お使いのフォームサービス（送信先）に合わせて設定してください。 -->
+<section id="contact" class="form-sec contact-sec">
+  <div class="form-wrap">
+    <h2 class="h2">ご相談・無料訪問見積もりの<br>ご依頼はこちら</h2>
+    <p class="form-sub">お電話・メールでのご相談、訪問見積もりはすべて無料です。</p>
+    <div class="tel-big">
+      <p class="tel-label">お電話でのご相談</p>
+      <a class="tel-num" href="tel:0368333394">03-6833-3394</a>
+      <p class="tel-hours">受付 9:00〜17:00</p>
+    </div>
+    <p class="or-line"><span>または、フォームからご相談ください</span></p>
+    <form action="#" method="post">
+      <fieldset class="choice">
+        <legend>ご依頼内容<span class="req">必須</span></legend>
+        <label><input type="radio" name="request" value="相談" required>まずは相談したい</label>
+        <label><input type="radio" name="request" value="訪問見積もり">無料訪問見積もりを依頼したい</label>
+      </fieldset>
+      <label>お名前<span class="req">必須</span><input type="text" name="name" autocomplete="name" required></label>
+      <label>ご住所<span class="req">必須</span><input type="text" name="address" autocomplete="street-address" required></label>
+      <label>電話番号<span class="req">必須</span><input type="tel" name="tel" autocomplete="tel" inputmode="tel" required></label>
+      <label>メールアドレス<span class="req">必須</span><input type="email" name="email" autocomplete="email" required></label>
+      <fieldset class="choice">
+        <legend>ご希望の連絡方法</legend>
+        <label><input type="radio" name="contact_by" value="電話">電話</label>
+        <label><input type="radio" name="contact_by" value="メール">メール</label>
+        <label><input type="radio" name="contact_by" value="どちらでも" checked>どちらでも</label>
+      </fieldset>
+      <label>気になるプラン
+        <select name="plan"><option>まだ決めていない</option><option>PUTTING LOUNGE（80〜100万円）</option><option>SHORT GAME GARDEN（120〜160万円）</option><option>PRIVATE COURSE（400万円〜）</option></select>
+      </label>
+      <label>ご相談内容<textarea name="message" rows="5" placeholder="お庭の広さ、ご希望の時期、気になることなど、ご自由にお書きください"></textarea></label>
+      <button class="btn" type="submit">無料で相談・見積もりを依頼する</button>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="footer">
+  THE PRIVATE GREEN by 日本人工芝計画<br>
+  日本人工芝計画株式会社　〒340-0012 埼玉県草加市神明2-1-6　TEL <a href="tel:0368333394">03-6833-3394</a>（受付 9:00〜17:00）
+</footer>
+
+<div class="fixed-cta">
+  <a class="f-form" href="#form"><small>期間限定・無料特典</small>お庭の完成イメージ動画を無料でお作りします</a>
+  <a class="f-tel" href="tel:0368333394">電話で相談</a>
+  <a class="f-contact" href="#contact">お問い合わせ・ご相談</a>
+</div>
+
+<script>
+{
+  const h=document.querySelector('.header'),hero=document.querySelector('.hero');
+  const onScroll=()=>{};
+  window.addEventListener('scroll',onScroll,{passive:true});onScroll();
+  document.querySelectorAll('.vframe video').forEach(v=>{const show=()=>v.parentElement.classList.add('ready');if(v.readyState>=2)show();else v.addEventListener('loadeddata',show)});
+}
+
+(function(){var t=document.getElementById('ovTrack');if(!t)return;var c=t.querySelectorAll('.ov-card'),d=document.querySelectorAll('#ovDots span');
+function idx(){var m=t.scrollLeft+t.clientWidth/2,b=0,bd=1e9;c.forEach(function(e,i){var x=e.offsetLeft+e.offsetWidth/2,dd=Math.abs(x-m);if(dd<bd){bd=dd;b=i}});return b}
+function go(i){i=Math.max(0,Math.min(c.length-1,i));t.scrollTo({left:c[i].offsetLeft-(t.clientWidth-c[i].offsetWidth)/2,behavior:'smooth'})}
+t.addEventListener('scroll',function(){var i=idx();d.forEach(function(e,j){e.classList.toggle('on',j===i)})},{passive:true});
+document.getElementById('ovPrev').onclick=function(){go(idx()-1)};document.getElementById('ovNext').onclick=function(){go(idx()+1)};})();
+
+
+(function(){var st=document.getElementById('wkStage');if(st){var sl=st.querySelectorAll('.wk-slide'),n=0,tm,bar=document.getElementById('wkBar'),now=document.getElementById('wkNow');
+function show(i){sl[n].classList.remove('on');n=(i+sl.length)%sl.length;sl[n].classList.add('on');now.textContent=('0'+(n+1)).slice(-2);bar.classList.remove('run');void bar.offsetWidth;bar.classList.add('run');clearTimeout(tm);tm=setTimeout(function(){show(n+1)},6000)}
+document.getElementById('wkPrev').onclick=function(){show(n-1)};document.getElementById('wkNext').onclick=function(){show(n+1)};
+var sx=0;st.addEventListener('touchstart',function(e){sx=e.touches[0].clientX},{passive:true});st.addEventListener('touchend',function(e){var d=e.changedTouches[0].clientX-sx;if(Math.abs(d)>40)show(n+(d<0?1:-1))});show(0);}
+var rv=document.querySelectorAll('.rv');if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.2});rv.forEach(function(e){io.observe(e)})}else rv.forEach(function(e){e.classList.add('in')});})();
+</script>
+</body>
+</html>
