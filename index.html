@@ -36,9 +36,11 @@ section{padding:72px 0}
 
 /* ===== ヘッダー ===== */
 /* ヘッダー：最初は動画の上に透明で重ね、スクロールすると白背景に切り替わる */
-.header{position:absolute;top:0;left:0;right:0;z-index:20;background:transparent;border-bottom:1px solid transparent;color:#fff;transition:background .4s,color .4s,border-color .4s;animation:fadeIn 2s ease 6.8s both}
+.header{position:absolute;top:0;left:0;right:0;z-index:20;background:transparent;border-bottom:1px solid transparent;color:#fff;transition:background .4s,color 1.6s,border-color .4s;animation:fadeIn 1.6s ease .4s both}
+.header.pre{color:var(--ink)}
+.header.pre .btn{background:var(--green);color:#fff}
 .header.solid{background:#fff;color:var(--ink);border-bottom-color:var(--line)}
-/* ===== 最初の表示：見出し → 動画 → ヘッダーの順にふわっと表示 ===== */
+/* ===== 最初の表示：見出しとヘッダー（問い合わせ・電話）を同時に表示 → 動画 ===== */
 @keyframes textIn{0%{opacity:0;transform:translateY(14px);filter:blur(14px);letter-spacing:.24em}60%{opacity:.85;filter:blur(3px)}100%{opacity:1;transform:none;filter:none;letter-spacing:.12em}}
 @keyframes toWhite{to{color:#fff;text-shadow:0 2px 16px rgba(0,0,0,.35)}}
 @keyframes fadeIn{from{opacity:0}to{opacity:1}}
@@ -65,7 +67,7 @@ section{padding:72px 0}
 .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(to bottom,rgba(0,0,0,.55),rgba(0,0,0,.05) 60%);opacity:0;animation:fadeIn 1.6s ease-in-out 2.6s forwards}
 .hero-inner{position:relative;z-index:1;width:100%;max-width:1320px;margin:0 auto;padding:clamp(120px,16vh,170px) 24px 0}
 /* 左下：おすすめプランの紹介（UMITOの地域紹介の形） */
-.feature{position:relative;z-index:1;width:100%;max-width:1320px;margin:40px auto 0;padding:0 24px clamp(48px,8vh,80px);color:#fff;opacity:0;animation:fadeIn 2.2s ease 6.4s forwards;text-shadow:0 2px 14px rgba(0,0,0,.35)}
+.feature{position:relative;z-index:1;width:100%;max-width:1320px;margin:40px auto 0;padding:0 24px clamp(48px,8vh,80px);color:#fff;opacity:0;animation:fadeIn 1.6s ease 2.8s forwards;text-shadow:0 2px 14px rgba(0,0,0,.35)}
 .feature .tag{display:inline-block;margin:0 0 16px;padding:0 28px 6px;border-bottom:1px solid rgba(255,255,255,.85);font-family:'Cormorant Garamond',serif;font-size:clamp(16px,1.6vw,22px);letter-spacing:.08em}
 .feature .name{margin:0 0 14px;font-family:'Cormorant Garamond',serif;font-weight:400;font-size:clamp(40px,6.2vw,84px);line-height:1.05;letter-spacing:.02em}
 .feature .name i,.feature .tag i{font-style:italic}
@@ -281,7 +283,7 @@ form .btn{width:100%;margin-top:8px}
 /* スマホ下部の固定ボタン */
 .fixed-cta{display:none}
 @media (max-width:760px){
-  .fixed-cta{animation:fadeIn 1.6s ease 4s both;display:grid;grid-template-columns:1fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:30;background:#fff;border-top:1px solid var(--line);padding:8px 8px calc(8px + env(safe-area-inset-bottom));gap:6px}
+  .fixed-cta{animation:fadeIn 1.6s ease .4s both;display:grid;grid-template-columns:1fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:30;background:#fff;border-top:1px solid var(--line);padding:8px 8px calc(8px + env(safe-area-inset-bottom));gap:6px}
   .fixed-cta a{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;text-decoration:none;padding:10px 6px;font-weight:700;font-size:14px;line-height:1.35;border-radius:4px}
   .fixed-cta .f-form{grid-column:1/-1;background:#1F3A2A;color:#fff;padding:9px 8px}
   .fixed-cta .f-form small{font-size:11px;font-weight:500;letter-spacing:.12em;color:#D9BE85}
@@ -293,7 +295,7 @@ form .btn{width:100%;margin-top:8px}
 </head>
 <body>
 
-<header class="header">
+<header class="header pre">
   <div class="wrap">
     <a class="logo" href="#top">THE PRIVATE GREEN</a>
     <div class="header-right">
@@ -611,7 +613,7 @@ form .btn{width:100%;margin-top:8px}
 <script>
 /* トップ動画：文字が出た直後（2.6秒）に、動画の1本目の頭から再生を始める */
 (function(){var vs=document.querySelectorAll('.hero video');var reduce=window.matchMedia('(prefers-reduced-motion:reduce)').matches;
-setTimeout(function(){vs.forEach(function(v){if(getComputedStyle(v).display==='none')return;try{v.currentTime=0}catch(e){}var p=v.play();if(p&&p.catch)p.catch(function(){});});},reduce?0:2600);})();
+setTimeout(function(){var hd=document.querySelector('.header');if(hd)hd.classList.remove('pre');vs.forEach(function(v){if(getComputedStyle(v).display==='none')return;try{v.currentTime=0}catch(e){}var p=v.play();if(p&&p.catch)p.catch(function(){});});},reduce?0:2600);})();
 </script>
 <script>
 {
