@@ -293,6 +293,12 @@ form .btn{width:100%;margin-top:8px}
   .fixed-cta .f-contact{border:1px solid var(--ink);color:var(--ink)}
   body{padding-bottom:120px}
 }
+/* 日本語の改行：文節（<wbr>）の位置でだけ改行する */
+body{word-break:keep-all;overflow-wrap:break-word;line-break:strict}
+h1,h2,h3,.lead,.st-sub,.wk-ja,.mr-ja{text-wrap:balance}
+p,li,figcaption{text-wrap:pretty}
+.nw{white-space:nowrap}
+.lbl-note{grid-column:1/-1;font-size:12px;font-weight:400;color:var(--sub)}
 </style>
 </head>
 <body>
@@ -321,20 +327,20 @@ form .btn{width:100%;margin-top:8px}
     <source src="hero-sp.mp4" type="video/mp4">
   </video>
   <div class="hero-inner">
-    <p class="h1-pre">人工芝で造る</p>
-    <h1>我が家のお庭が、<br><span class="nb">アプローチ＆</span><span class="nb">パター場になる。</span></h1>
+    <p class="h1-pre">人工芝で<wbr>造る</p>
+    <h1>我が<wbr>家の<wbr>お庭が、<br><span class="nb">アプローチ＆</span><span class="nb">パター場に<wbr>なる。</span></h1>
   </div>
   <div class="feature">
     <p class="tag">Evergreen, <i>All Year Round.</i></p>
-    <p class="copy">砲台グリーンへアプローチショット、そしてパターでカップを狙う。<br>週末のお庭が、一番熱い3つのコースになる。</p>
+    <p class="copy">砲台グリーンへ<wbr>アプローチショット、<wbr>そして<wbr>パターで<wbr>カップを<wbr>狙う。<br>週末の<wbr>お庭が、<wbr>一番<wbr>熱い<wbr>3つの<wbr>コースに<wbr>なる。</p>
   </div>
 </section>
 
 <section class="intro">
   <div class="wrap">
-    <p class="lead">庭に出れば、<br>そこはあなただけのグリーン。</p>
-    <p class="lead">アプローチからパットまで、<br>本当に打てる。</p>
-    <p class="lead">友人と勝負して、<br>子どもと笑って、<br>ひとりで腕を磨く。</p>
+    <p class="lead">庭に<wbr>出れば、<br>そこは<wbr>あなただけの<wbr>グリーン。</p>
+    <p class="lead">アプローチから<wbr>パットまで、<br>本当に<wbr>打てる。</p>
+    <p class="lead">友人と<wbr>勝負して、<br>子どもと笑って、<br>ひとりで<wbr>腕を<wbr>磨く。</p>
   </div>
 </section>
 
@@ -344,26 +350,26 @@ form .btn{width:100%;margin-top:8px}
   <div class="wrap">
     <div class="wk-head">
       <p class="wk-en">Imagine Your Weekend</p>
-      <h2 class="wk-ja">こんな週末を、<br>想像してみてください。</h2>
+      <h2 class="wk-ja">こんな<wbr>週末を、<br>想像してみてください。</h2>
       <span class="wk-line" aria-hidden="true"></span>
     </div>
     <div class="wk-grid">
       <figure class="wk-item">
         <div class="vframe">
           <img src="img/scene-friends.jpg" alt="友人と自宅の庭でアプローチ勝負をする様子" loading="lazy">
-          <figcaption><span class="wk-no">With Friends</span>友人を呼んで、<br>アプローチからパターまで真剣勝負。<br>負けた人が、今夜のワインを開ける。</figcaption>
+          <figcaption><span class="wk-no">With Friends</span>友人を<wbr>呼んで、<br>アプローチから<wbr>パターまで<wbr>真剣勝負。<br>負けた<wbr>人が、<wbr>今夜の<wbr>ワインを<wbr>開ける。</figcaption>
         </div>
       </figure>
       <figure class="wk-item">
         <div class="vframe">
           <img src="img/scene-family.jpg" alt="息子とパター対決をする家族" loading="lazy">
-          <figcaption><span class="wk-no">With Family</span>息子とパター対決。<br>初めてのカップインを、<br>家族みんなで喜ぶ。</figcaption>
+          <figcaption><span class="wk-no">With Family</span>息子と<wbr>パター対決。<br>初めての<wbr>カップインを、<br>家族みんなで<wbr>喜ぶ。</figcaption>
         </div>
       </figure>
       <figure class="wk-item">
         <div class="vframe">
           <img src="img/scene-morning.jpg" alt="朝、ひとりで庭のグリーンでパター練習" loading="lazy">
-          <figcaption><span class="wk-no">On Your Own</span>休日の朝、コーヒー片手に<br>ひとり静かに練習を繰り返す。</figcaption>
+          <figcaption><span class="wk-no">On Your Own</span>休日の<wbr>朝、<wbr>コーヒー片手に<br>ひとり静かに<wbr>練習を<wbr>繰り返す。</figcaption>
         </div>
       </figure>
     </div>
@@ -380,18 +386,18 @@ form .btn{width:100%;margin-top:8px}
       </div>
       <div class="st-text rv">
         <p class="st-en">Our Story</p>
-        <h2 class="st-ttl">人工芝で、<br>ゴルフ場をつくってきました。</h2>
-        <p class="st-p">私たちは、人工芝の施工を専門に手がけてきた会社です。ご自宅のお庭のパターゴルフから、ゴルフ練習場の人工芝工事などの施設まで。人工芝には、強度が高く長期間長持ちすること、ふわふわとした踏み心地、そして雑草も生えないメンテナンスフリーなど、良い面がたくさんあります。</p>
+        <h2 class="st-ttl">人工芝で、<br>ゴルフ場を<wbr>つくってきました。</h2>
+        <p class="st-p">私たちは、<wbr>人工芝の<wbr>施工を<wbr>専門に<wbr>手が<wbr>けてきた<wbr>会社です。<wbr>ご自宅の<wbr>お庭の<wbr>パターゴルフから、<wbr>ゴルフ練習場の<wbr>人工芝工事などの<wbr>施設まで。<wbr>人工芝には、<wbr>強度が<wbr>高く<wbr>長期間長持ちする<wbr>こと、<wbr>ふわふわとした<wbr>踏み心地、そして<wbr>雑草も<wbr>生えない<wbr>メンテナンスフリーなど、<wbr>良い<wbr>面が<wbr>たくさん<wbr>あります。</p>
       </div>
     </div>
     <div class="st-row rev">
       <div class="st-pics rv">
-        <p class="st-sub">だから、10年先まで使い続けられる<br>パター場を、ご自宅に工事できます。</p>
+        <p class="st-sub">だから、<wbr>10年先まで<wbr>使い続けられる<br>パター場を、<wbr>ご自宅に<wbr>工事できます。</p>
         <div class="st-pic wide has-img"><img src="img/story-base.jpg" alt="水平器で下地の平らさと傾斜を確かめる職人" loading="lazy"></div>
       </div>
       <div class="st-text rv">
-        <p class="st-p">下地工事から人工芝の仕上げまで、すべて自社の職人が一貫して施工します。水はけと平らさを整えた下地に傾斜をつくり、パター専用の人工芝を張り上げます。</p>
-        <p class="st-p">芝刈りも、水やりも、雑草取りもいりません。手間をかけることなく、いつでも打てるグリーンが、ずっとお庭にあり続けます。</p>
+        <p class="st-p">下地工事から<wbr>人工芝の<wbr>仕上げまで、<wbr>すべて<wbr>自社の<wbr>職人が<wbr>一貫して<wbr>施工します。<wbr>水はけと<wbr>平らさを<wbr>整えた<wbr>下地に<wbr>傾斜を<wbr>つくり、<wbr>パター専用の<wbr>人工芝を<wbr>張り<wbr>上げます。</p>
+        <p class="st-p">芝刈りも、<wbr>水やりも、<wbr>雑草取りも<wbr>いりません。<wbr>手間を<wbr>かける<wbr>ことなく、<wbr>いつでも<wbr>打てる<wbr>グリーンが、<wbr>ずっと<wbr>お庭に<wbr>あり続けます。</p>
         <p class="st-sign"><span class="nb">THE PRIVATE GREEN <i>by</i></span> <span class="nb">日本人工芝計画</span></p>
       </div>
     </div>
@@ -400,11 +406,11 @@ form .btn{width:100%;margin-top:8px}
 
 <section class="merits">
   <div class="wrap">
-    <div class="mr-head"><p class="mr-en">Your Own Green</p><h2 class="mr-ja">本当に打てるから、<br>本気になれる。</h2><span class="mr-line"></span></div>
+    <div class="mr-head"><p class="mr-en">Your Own Green</p><h2 class="mr-ja">本当に<wbr>打てるから、<br>本気に<wbr>なれる。</h2><span class="mr-line"></span></div>
     <div class="grid3">
-      <div class="merit"><img class="mr-img" src="img/merit-friends.jpg" alt="カップインで盛り上がる友人たち" loading="lazy"><h3>3つのミニコースで、<br>友人と本気で勝負できる</h3><p>打数を競えるコース設計。アプローチからカップインまで、1打で盛り上がる。</p></div>
-      <div class="merit"><img class="mr-img" src="img/merit-approach.jpg" alt="砲台グリーンへのアプローチショット" loading="lazy"><h3>本当に打てる、本物の手応え</h3><p>傾斜と砲台グリーンで、コースさながらのアプローチとパットが打てる。</p></div>
-      <div class="merit"><img class="mr-img" src="img/merit-morning.jpg" alt="出勤前、玄関前のグリーンでパター練習" loading="lazy"><h3>もちろん、毎日の練習にも</h3><p>玄関を出ればグリーン。朝の5分で、週末のスコアが変わる。</p></div>
+      <div class="merit"><img class="mr-img" src="img/merit-friends.jpg" alt="カップインで盛り上がる友人たち" loading="lazy"><h3>3つの<wbr>ミニコースで、<br>友人と<wbr>本気で<wbr>勝負できる</h3><p>打数を<wbr>競える<wbr>コース設計。<wbr>アプローチから<wbr>カップインまで、<wbr>1打で<wbr>盛り上がる。</p></div>
+      <div class="merit"><img class="mr-img" src="img/merit-approach.jpg" alt="砲台グリーンへのアプローチショット" loading="lazy"><h3>本当に<wbr>打てる、<wbr>本物の<wbr>手応え</h3><p>傾斜と<wbr>砲台グリーンで、<wbr>コースさながらの<wbr>アプローチと<wbr>パットが<wbr>打てる。</p></div>
+      <div class="merit"><img class="mr-img" src="img/merit-morning.jpg" alt="出勤前、玄関前のグリーンでパター練習" loading="lazy"><h3>もちろん、<wbr>毎日の<wbr>練習にも</h3><p>玄関を<wbr>出れば<wbr>グリーン。<wbr>朝の<wbr>5分で、<wbr>週末の<wbr>スコアが<wbr>変わる。</p></div>
     </div>
   </div>
 </section>
@@ -414,43 +420,43 @@ form .btn{width:100%;margin-top:8px}
   <div class="of-inner">
     <div class="of-panel">
       <p class="of-tag">期間限定・無料特典</p>
-      <h2 class="of-ttl">お庭の完成動画を、<br>無料でお作りします。</h2>
-      <p class="of-txt">お庭の写真を2枚送るだけで、パターグリーンとアプローチを施工した完成イメージを動画にしてお送りいたします。</p>
-      <ul class="of-list"><li>写真2枚を送るだけ</li><li>費用は一切かかりません</li><li>ご希望の方のみ、無料で訪問見積もり</li></ul>
-      <a class="of-btn" href="#form"><em class="of-free">無料</em>完成イメージ動画を依頼する<span>→</span></a>
-      <p class="of-note">※動画はAIで作成したイメージです。正式なプランは現地調査の後にご提案します。</p>
+      <h2 class="of-ttl">お庭の<wbr>完成動画を、<br>無料で<wbr>お作りします。</h2>
+      <p class="of-txt">お庭の<wbr>写真を<wbr>2枚送るだけで、<wbr>パターグリーンと<wbr>アプローチを<wbr>施工した<wbr>完成イメージを<wbr>動画に<wbr>してお送りいたします。</p>
+      <ul class="of-list"><li>写真2枚を<wbr>送るだけ</li><li>費用は<wbr>一切かかりません</li><li>ご希望の<wbr>方のみ、<wbr>無料で<wbr>訪問見積もり</li></ul>
+      <a class="of-btn" href="#form"><em class="of-free">無料</em>完成イメー<wbr>ジ動画を<wbr>依頼する<span>→</span></a>
+      <p class="of-note">※動画は<wbr>AIで<wbr>作成した<wbr>イメージです。<wbr>正式な<wbr>プランは<wbr>現地調査の<wbr>後に<wbr>ご提案します。</p>
     </div>
   </div>
 </section>
 
 <section id="plans">
   <div class="wrap" style="max-width:1180px">
-    <h2 class="h2" style="text-align:center;margin-bottom:8px">3つのプラン</h2>
-    <p style="margin:0 0 32px;text-align:center;color:var(--sub)">お庭の広さと、どう遊びたいかに合わせて、一式でご提案します。</p>
+    <h2 class="h2" style="text-align:center;margin-bottom:8px">3つの<wbr>プラン</h2>
+    <p style="margin:0 0 32px;text-align:center;color:var(--sub)">お庭の<wbr>広さと、<wbr>どう<wbr>遊びたいかに<wbr>合わせて、<wbr>一式で<wbr>ご提案します。</p>
     <div class="plans">
       <div class="plan">
         <p class="rank">入門</p>
         <h3>PUTTING LOUNGE</h3>
         <p class="yen">100万円〜<span>（税抜）</span></p>
-        <p class="size">目安の広さ 15〜40㎡</p>
-        <p>まずは我が家にグリーンを。パターと寄せを楽しめる庭。長方形のパター＆アプローチグリーン、傾斜づくり、カップ2つ。</p>
-        <p class="svc">イメージ図面でご提案／施工後の点検2回</p>
+        <p class="size">目安の<wbr>広さ 15〜40㎡</p>
+        <p>まずは<wbr>我が<wbr>家に<wbr>グリーンを。<wbr>パターと<wbr>寄せを<wbr>楽しめる<wbr>庭。<wbr>長方形の<wbr>パター＆アプローチグリーン、<wbr>傾斜づくり、<wbr>カップ2つ。</p>
+        <p class="svc">イメージ図面で<wbr>ご提案／施工後の<wbr>点検2回</p>
       </div>
       <div class="plan main">
         <p class="badge">いちばん選ばれています</p>
         <h3>SHORT GAME GARDEN</h3>
         <p class="yen">318〜472万円<span>（税抜）</span></p>
-        <p class="size">目安の広さ 30〜45㎡</p>
-        <p>友人や家族と打数を競える3コース。オーダーメイド形状のグリーンと砲台グリーンで、ランニングアプローチや左足上がりまで実戦的に。カップ3つ。バンカーの設置や、フルショットの練習にも対応できます。</p>
-        <p class="svc">実戦想定のレイアウト設計／施工後6年保証</p>
+        <p class="size">目安の<wbr>広さ 30〜45㎡</p>
+        <p>友人や<wbr>家族と<wbr>打数を<wbr>競える<wbr>3コース。<wbr>オーダーメイド形状の<wbr>グリーンと<wbr>砲台グリーンで、<wbr>ランニングアプローチや<wbr>左足上がりまで<wbr>実戦的に。<wbr>カップ3つ。<wbr>バンカーの<wbr>設置や、<wbr>フルショットの<wbr>練習にも<wbr>対応できます。</p>
+        <p class="svc">実戦想定の<wbr>レイアウト設計／施工後<wbr>6年保証</p>
       </div>
       <div class="plan">
         <p class="rank">最上位</p>
         <h3>PRIVATE COURSE</h3>
         <p class="yen">918万円〜<span>（税抜）</span></p>
-        <p class="size">目安の広さ 45㎡以上</p>
-        <p>自宅に、本格的なコースを。複数グリーン＋アプローチ＋練習打席。大理石珪砂のバンカー、2重ネットで安心のフルショット練習、ナイター照明、パーゴラの設置まで、植栽・外構と一体で設計。</p>
-        <p class="svc">役員が担当・デザイン監修／年1回点検／6年保証</p>
+        <p class="size">目安の<wbr>広さ 45㎡以上</p>
+        <p>自宅に、<wbr>本格的な<wbr>コースを。<wbr>複数グリーン＋アプローチ＋練習打席。<wbr>大理石珪砂の<wbr>バンカー、<wbr>2重ネットで<wbr>安心の<wbr>フルショット練習、<wbr>ナイター照明、<wbr>パーゴラの<wbr>設置まで、<wbr>植栽・外構と<wbr>一体で<wbr>設計。</p>
+        <p class="svc">役員が<wbr>担当・デザイン監修／年1回点検／6年保証</p>
       </div>
     </div>
   </div>
@@ -459,31 +465,31 @@ form .btn{width:100%;margin-top:8px}
 <section class="voice" id="voice">
   <div class="ov-head">
     <h2 class="ov-title">Owner’s<br><i>Voice</i></h2>
-    <p class="ov-sub">オーナー様の声</p>
+    <p class="ov-sub">オーナー様の<wbr>声</p>
   </div>
   <div class="ov-track" id="ovTrack">
       <article class="ov-card">
-        <div class="ov-img"><span>[お客様のお庭の写真 1]</span></div>
+        <div class="ov-img"><span>[お客様の<wbr>お庭の<wbr>写真 1]</span></div>
         <div class="ov-body">
-          <h3>[お客様の声の見出し：例）週末、友人が自然と集まる庭になりました]</h3>
+          <h3>[お客様の<wbr>声の<wbr>見出し：例）<wbr>週末、<wbr>友人が<wbr>自然と<wbr>集まる<wbr>庭に<wbr>なりました]</h3>
           <p class="ov-who">[○様　40代 ／ ご職業]</p>
-          <p class="ov-at"><i>at</i> [地域]　SHORT GAME GARDEN</p>
+          <p class="ov-at"><i>at</i> [地域]<wbr>　SHORT GAME GARDEN</p>
         </div>
       </article>
       <article class="ov-card">
-        <div class="ov-img"><span>[お客様のお庭の写真 2]</span></div>
+        <div class="ov-img"><span>[お客様の<wbr>お庭の<wbr>写真 2]</span></div>
         <div class="ov-body">
-          <h3>[お客様の声の見出し：例）息子との勝負が、休日のいちばんの楽しみに]</h3>
+          <h3>[お客様の<wbr>声の<wbr>見出し：例）<wbr>息子との<wbr>勝負が、<wbr>休日の<wbr>いちばんの<wbr>楽しみに<wbr>]</h3>
           <p class="ov-who">[○様　40代 ／ ご職業]</p>
-          <p class="ov-at"><i>at</i> [地域]　PUTTING LOUNGE</p>
+          <p class="ov-at"><i>at</i> [地域]<wbr>　PUTTING LOUNGE</p>
         </div>
       </article>
       <article class="ov-card">
-        <div class="ov-img"><span>[お客様のお庭の写真 3]</span></div>
+        <div class="ov-img"><span>[お客様の<wbr>お庭の<wbr>写真 3]</span></div>
         <div class="ov-body">
-          <h3>[お客様の声の見出し：例）朝の10分の練習で、寄せの感覚が変わった]</h3>
+          <h3>[お客様の<wbr>声の<wbr>見出し：例）<wbr>朝の<wbr>10分の<wbr>練習で、<wbr>寄せの<wbr>感覚が<wbr>変わった]</h3>
           <p class="ov-who">[○様　50代 ／ ご職業]</p>
-          <p class="ov-at"><i>at</i> [地域]　PRIVATE COURSE</p>
+          <p class="ov-at"><i>at</i> [地域]<wbr>　PRIVATE COURSE</p>
         </div>
       </article>
   </div>
@@ -493,19 +499,19 @@ form .btn{width:100%;margin-top:8px}
     <button class="ov-arrow" id="ovNext" aria-label="次へ">&gt;</button>
   </div>
   <div class="ov-cta">
-    <a class="ov-btn ov-btn-free" href="#form"><small>期間限定・無料特典</small>お庭の完成イメージ動画を<br class="sp-br">無料でお作りします</a>
+    <a class="ov-btn ov-btn-free" href="#form"><small>期間限定・無料特典</small>お庭の<wbr>完成イメー<wbr>ジ動画を<br class="sp-br">無料で<wbr>お作りします</a>
     <a class="ov-btn ov-btn-line" href="#contact">お問い合わせ・ご相談</a>
   </div>
 </section>
 
 <section>
   <div class="wrap">
-    <h2 class="h2">本当に打てる人工芝パターグリーンを<br class="sp-br">つくれる理由</h2>
+    <h2 class="h2">本当に<wbr>打てる<wbr>人工芝パターグリーンを<br class="sp-br">つくれる<wbr>理由</h2>
     <div class="grid2">
-      <div class="reason"><h3>01　パター専用の人工芝</h3><p>パター用13mm人工芝の施工実績多数。</p></div>
-      <div class="reason"><h3>02　傾斜とアンジュレーション</h3><p>フラットではなく、本物のグリーンのような傾斜を下地から造ります。</p></div>
-      <div class="reason"><h3>03　実戦を想定したレイアウト設計</h3><p>砲台グリーン、ランニングアプローチ、左足上がりのライなど、コースで差がつく場面を庭で再現できるよう設計します。</p></div>
-      <div class="reason"><h3>04　下請けなしの自社施工と6年保証</h3><p>下地工事から一貫して自社の職人が施工。</p></div>
+      <div class="reason"><h3>01　パター専用の<wbr>人工芝</h3><p>パター用13mm人工芝の<wbr>施工実績多数。</p></div>
+      <div class="reason"><h3>02　傾斜と<wbr>アンジュレーション</h3><p>フラットではなく、<wbr>本物の<wbr>グリーンのような<wbr>傾斜を<wbr>下地から<wbr>造ります。</p></div>
+      <div class="reason"><h3>03　実戦を<wbr>想定した<wbr>レイアウト設計</h3><p>砲台グリーン、<wbr>ランニングアプローチ、<wbr>左足上がりの<wbr>ライなど、<wbr>コースで<wbr>差が<wbr>つく<wbr>場面を<wbr>庭で<wbr>再現できるよう<wbr>設計します。</p></div>
+      <div class="reason"><h3>04　下請けなしの<wbr>自社施工と<wbr>6年保証</h3><p>下地工事から<wbr>一貫して<wbr>自社の<wbr>職人が<wbr>施工。</p></div>
     </div>
   </div>
 </section>
@@ -513,12 +519,12 @@ form .btn{width:100%;margin-top:8px}
 
 <section style="padding-top:0">
   <div class="wrap">
-    <h2 class="h2">ご依頼の流れ</h2>
+    <h2 class="h2">ご依頼の<wbr>流れ</h2>
     <ol class="flow">
-      <li><b>1</b><br>お庭の写真を送る</li>
-      <li><b>2</b><br>完成イメージ動画が届く（無料）</li>
-      <li><b>3</b><br>無料の訪問見積もり</li>
-      <li><b>4</b><br>施工（工期 [〇日]）</li>
+      <li><b>1</b><br>お庭の<wbr>写真を<wbr>送る</li>
+      <li><b>2</b><br>完成イメー<wbr>ジ動画が<wbr>届く<wbr>（無料）</li>
+      <li><b>3</b><br>無料の<wbr>訪問見積もり</li>
+      <li><b>4</b><br>施工<wbr>（工期 <wbr>[〇日]）</li>
       <li><b>5</b><br>点検・保証</li>
     </ol>
   </div>
@@ -526,12 +532,12 @@ form .btn{width:100%;margin-top:8px}
 
 <section style="padding-top:0">
   <div class="wrap faq">
-    <h2 class="h2">よくあるご質問</h2>
-    <details><summary>Q. 庭が狭くてもできますか？</summary><p>A. 15㎡からご提案できます。[回答]</p></details>
-    <details><summary>Q. 雨の日や冬でも使えますか？</summary><p>A. [回答]</p></details>
-    <details><summary>Q. お手入れは必要ですか？</summary><p>A. [回答]</p></details>
-    <details><summary>Q. 工期はどのくらいですか？</summary><p>A. [回答]</p></details>
-    <details><summary>Q. 対応エリアはどこですか？</summary><p>A. 東京・埼玉・神奈川・千葉・茨城・栃木・群馬です。</p></details>
+    <h2 class="h2">よく<wbr>ある<wbr>ご質問</h2>
+    <details><summary>Q. 庭が<wbr>狭くても<wbr>できますか？</summary><p>A. 15㎡から<wbr>ご提案できます。<wbr>[回答]</p></details>
+    <details><summary>Q. 雨の<wbr>日や<wbr>冬でも<wbr>使えますか？</summary><p>A. <wbr>[回答]</p></details>
+    <details><summary>Q. お手入れは<wbr>必要ですか？</summary><p>A. <wbr>[回答]</p></details>
+    <details><summary>Q. 工期は<wbr>どの<wbr>くらいですか？</summary><p>A. <wbr>[回答]</p></details>
+    <details><summary>Q. 対応エリアは<wbr>どこですか？</summary><p>A. 東京・埼玉・神奈川・千葉・茨城・栃木・群馬です。</p></details>
   </div>
 </section>
 
@@ -540,24 +546,24 @@ form .btn{width:100%;margin-top:8px}
      写真を受け取るため enctype="multipart/form-data" にしています。 -->
 <section id="form" class="form-sec">
   <div class="form-wrap">
-    <h2 class="h2">無料で、お庭の完成動画を作ります</h2>
-    <p class="form-sub">ご希望の方には、無料の訪問見積もりも承ります。<br>お電話でのご相談：<a href="tel:0368333394"><b>03-6833-3394</b></a>（受付 9:00〜17:00）</p>
-    <p class="sms-note">※ご返信に時間がかかるケースがあるため、ご返信した際にはショートメールでお知らせします。</p>
+    <h2 class="h2">無料で、<wbr>お庭の<wbr>完成動画を<wbr>作ります</h2>
+    <p class="form-sub">ご希望の<wbr>方には、<wbr>無料の<wbr>訪問見積もりも<wbr>承ります。<br>お電話での<wbr>ご相談：<a href="tel:0368333394"><b>03-6833-3394</b></a><span class="nw">（受付 9:00〜17:00）</span></p>
+    <p class="sms-note">※ご返信に<wbr>時間が<wbr>かかる<wbr>ケースが<wbr>ある<wbr>ため、<wbr>ご返信した<wbr>際には<wbr>ショートメールで<wbr>お知らせします。</p>
     <form action="#" method="post" enctype="multipart/form-data">
       <label>お名前<span class="req">必須</span><input type="text" name="name" autocomplete="name" required></label>
       <label>ご住所<span class="req">必須</span><input type="text" name="address" autocomplete="street-address" required></label>
       <label>メールアドレス<span class="req">必須</span><input type="email" name="email" autocomplete="email" required></label>
-      <label>携帯電話番号（ショートメールでお知らせします）<span class="req">必須</span><input type="tel" name="mobile" autocomplete="tel" inputmode="tel" required></label>
-      <label>お庭の写真（2〜3枚）<span class="req">必須</span><input type="file" name="photos" accept="image/*" multiple required></label>
-      <label>お庭のおおよその広さ
+      <label>携帯電話番号<span class="req">必須</span><small class="lbl-note">ショートメールでお知らせします</small><input type="tel" name="mobile" autocomplete="tel" inputmode="tel" required></label>
+      <label>お庭の<wbr>写真<wbr>（2〜3枚）<span class="req">必須</span><input type="file" name="photos" accept="image/*" multiple required></label>
+      <label>お庭の<wbr>おおよその<wbr>広さ
         <select name="size"><option>15㎡未満</option><option>15〜30㎡</option><option>30〜45㎡</option><option>45㎡以上</option><option>わからない</option></select>
       </label>
-      <label>ご検討の時期
+      <label>ご検討の<wbr>時期
         <select name="timing"><option>3か月以内</option><option>半年以内</option><option>1年以内</option><option>情報収集中</option></select>
       </label>
-      <label class="agree"><input type="checkbox" name="agree" required>お届けする動画の二次利用（SNS投稿・他社への提示など）はしないことに同意します</label>
-      <p class="flow-note">①お庭の写真を2枚送る　→　②パターグリーンとアプローチを施工した完成イメージ動画を無料でお届け（AI作成）　→　③ご希望の方のみ、無料で訪問見積もり</p>
-      <button class="btn" type="submit">写真2枚で完成動画をお届け</button>
+      <label class="agree"><input type="checkbox" name="agree" required>お届けする<wbr>動画の<wbr>二次利用<wbr>（SNS投稿・他社への<wbr>提示など）は<wbr>しないことに<wbr>同意します</label>
+      <p class="flow-note">①お庭の<wbr>写真を<wbr>2枚送る<wbr>　→　②パターグリーンと<wbr>アプローチを<wbr>施工した<wbr>完成イメー<wbr>ジ動画を<wbr>無料で<wbr>お届け<wbr>（AI作成）<wbr>　→　③ご希望の<wbr>方のみ、<wbr>無料で<wbr>訪問見積もり</p>
+      <button class="btn" type="submit">写真2枚で<wbr>完成動画を<wbr>お届け</button>
     </form>
   </div>
 </section>
@@ -567,35 +573,35 @@ form .btn{width:100%;margin-top:8px}
      action と method は、お使いのフォームサービス（送信先）に合わせて設定してください。 -->
 <section id="contact" class="form-sec contact-sec">
   <div class="form-wrap">
-    <h2 class="h2">ご相談・無料訪問見積もりの<br>ご依頼はこちら</h2>
-    <p class="form-sub">お電話・メールでのご相談、訪問見積もりはすべて無料です。</p>
+    <h2 class="h2">ご相談・無料訪問見積もりの<br>ご依頼は<wbr>こちら</h2>
+    <p class="form-sub">お電話・<wbr>メールでの<wbr>ご相談、<wbr>訪問見積もりは<wbr>すべて<wbr>無料です。</p>
     <div class="tel-big">
-      <p class="tel-label">お電話でのご相談</p>
+      <p class="tel-label">お電話での<wbr>ご相談</p>
       <a class="tel-num" href="tel:0368333394">03-6833-3394</a>
       <p class="tel-hours">受付 9:00〜17:00</p>
     </div>
-    <p class="or-line"><span>または、フォームからご相談ください</span></p>
+    <p class="or-line"><span>または、<wbr>フォームから<wbr>ご相談ください</span></p>
     <form action="#" method="post">
       <fieldset class="choice">
         <legend>ご依頼内容<span class="req">必須</span></legend>
-        <label><input type="radio" name="request" value="相談" required>まずは相談したい</label>
-        <label><input type="radio" name="request" value="訪問見積もり">無料訪問見積もりを依頼したい</label>
+        <label><input type="radio" name="request" value="相談" required>まずは<wbr>相談したい</label>
+        <label><input type="radio" name="request" value="訪問見積もり">無料訪問見積もりを<wbr>依頼したい</label>
       </fieldset>
       <label>お名前<span class="req">必須</span><input type="text" name="name" autocomplete="name" required></label>
       <label>ご住所<span class="req">必須</span><input type="text" name="address" autocomplete="street-address" required></label>
       <label>電話番号<span class="req">必須</span><input type="tel" name="tel" autocomplete="tel" inputmode="tel" required></label>
       <label>メールアドレス<span class="req">必須</span><input type="email" name="email" autocomplete="email" required></label>
       <fieldset class="choice">
-        <legend>ご希望の連絡方法</legend>
+        <legend>ご希望の<wbr>連絡方法</legend>
         <label><input type="radio" name="contact_by" value="電話">電話</label>
         <label><input type="radio" name="contact_by" value="メール">メール</label>
         <label><input type="radio" name="contact_by" value="どちらでも" checked>どちらでも</label>
       </fieldset>
-      <label>気になるプラン
+      <label>気に<wbr>なる<wbr>プラン
         <select name="plan"><option>まだ決めていない</option><option>PUTTING LOUNGE（100万円〜）</option><option>SHORT GAME GARDEN（318〜472万円）</option><option>PRIVATE COURSE（918万円〜）</option></select>
       </label>
       <label>ご相談内容<textarea name="message" rows="5" placeholder="お庭の広さ、ご希望の時期、気になることなど、ご自由にお書きください"></textarea></label>
-      <button class="btn" type="submit">無料で相談・見積もりを依頼する</button>
+      <button class="btn" type="submit">無料で<wbr>相談・<wbr>見積もりを<wbr>依頼する</button>
     </form>
   </div>
 </section>
@@ -603,12 +609,12 @@ form .btn{width:100%;margin-top:8px}
 
 <footer class="footer">
   THE PRIVATE GREEN by 日本人工芝計画<br>
-  日本人工芝計画株式会社　〒340-0012 埼玉県草加市神明2-1-6　TEL <a href="tel:0368333394">03-6833-3394</a>（受付 9:00〜17:00）
+  <span class="nw">日本人工芝計画株式会社</span>　<span class="nw">〒340-0012 埼玉県草加市神明2-1-6</span>　TEL <a href="tel:0368333394">03-6833-3394</a><span class="nw">（受付 9:00〜17:00）</span>
 </footer>
 
 <div class="fixed-cta">
-  <a class="f-form" href="#form"><small>期間限定・無料特典</small>お庭の完成イメージ動画を無料でお作りします</a>
-  <a class="f-tel" href="tel:0368333394">電話で相談</a>
+  <a class="f-form" href="#form"><small>期間限定・無料特典</small>お庭の<wbr>完成イメー<wbr>ジ動画を<wbr>無料で<wbr>お作りします</a>
+  <a class="f-tel" href="tel:0368333394">電話で<wbr>相談</a>
   <a class="f-contact" href="#contact">お問い合わせ・ご相談</a>
 </div>
 
