@@ -223,4 +223,4 @@ Git に入れる前に消しても、見た目は変わりません。
 - 「本当に打てるから」の画像は `img/merit-*.jpg`（幅1000px、16:9で切り抜き表示）。
 - Our Storyの画像：大（縦4:5）`img/story-craft.jpg`＝カップの縁を仕上げる職人、小（正方形）`img/story-green.jpg`＝カップ横のボール（ボール以外の芝を軽くぼかし加工）、横長（3:2）`img/story-base.jpg`＝水平器で下地を確認する職人。
 - 日本語の改行対策：本文の日本語に、文節ごとに `<wbr>` を入れている（BudouX、`tools/add-wbr.py` で自動挿入）。CSSは `body{word-break:keep-all;overflow-wrap:break-word;line-break:strict}`、見出しは `text-wrap:balance`、本文は `text-wrap:pretty`。これで単語の途中で改行されない（iPhoneのSafariでも有効）。文章を直したら `python3 tools/add-wbr.py index.html` を実行し直す（要 `pip install budoux`）。
-- 受付時間・住所は `.nw`（改行しない）で囲んでいる。携帯電話番号の注記は入力欄の上に小さく表示。
+- 受付時間・住所は `.nw`（改行しない）で囲んでいる。スマホ（600px以下）では「こんな週末を」見出し・フォーム見出し・フォーム説明文の文字を少し小さくし、1〜2文字だけが次の行に落ちないようにしている。タブレット幅（761〜1000px）の「ご依頼の流れ」は3列。携帯電話番号の注記は入力欄の上に小さく表示。

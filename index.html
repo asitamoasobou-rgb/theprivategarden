@@ -298,6 +298,8 @@ body{word-break:keep-all;overflow-wrap:break-word;line-break:strict}
 h1,h2,h3,.lead,.st-sub,.wk-ja,.mr-ja{text-wrap:balance}
 p,li,figcaption{text-wrap:pretty}
 .nw{white-space:nowrap}
+@media (max-width:1000px) and (min-width:761px){.flow{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-width:600px){.wk-ja{font-size:clamp(21px,6vw,26px)}.form-sec h2{font-size:clamp(18px,5.2vw,24px);letter-spacing:.02em}.form-sub{font-size:13px}.flow-note{font-size:13px}}
 .lbl-note{grid-column:1/-1;font-size:12px;font-weight:400;color:var(--sub)}
 </style>
 </head>
