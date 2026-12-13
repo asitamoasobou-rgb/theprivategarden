@@ -105,7 +105,8 @@ section{padding:72px 0}
 .wk-arrow{background:none;border:1px solid #9A9A9A;color:var(--ink);width:40px;height:40px;border-radius:50%;font-family:'Cormorant Garamond',serif;font-size:18px;cursor:pointer;transition:background .3s}
 .wk-arrow:hover{background:#EDEAE2}
 @media(max-width:600px){.wk-arrow{width:34px;height:34px}}
-.story{max-width:1180px;margin:clamp(180px,22vw,300px) auto 0;padding:0 24px;text-align:left}
+.story-sec{background:#F7F6F2;padding:clamp(104px,12vw,170px) 0 0}
+.story{max-width:1180px;margin:0 auto;padding:0 24px;text-align:left}
 .st-row{display:grid;grid-template-columns:1.05fr 1fr;gap:clamp(40px,7vw,110px);align-items:center}
 .st-row+.st-row{margin-top:clamp(100px,12vw,170px)}
 .st-row.rev .st-pics{order:2}
@@ -135,8 +136,8 @@ section{padding:72px 0}
 /* ===== カード類 ===== */
 .box{background:#fff;padding:24px;border:1px solid var(--line)}
 /* こんな週末を：深い緑の帯で目立たせ、動画フレーム3つを並べる */
-.weekend{background:#14291C;color:#fff;padding:clamp(96px,13vw,160px) 0}
-.merits{padding:clamp(180px,20vw,300px) 0 clamp(96px,11vw,150px);background:#F7F6F2}
+.weekend{background:#14291C;color:#fff;padding:clamp(64px,8vw,104px) 0 clamp(96px,13vw,160px)}
+.merits{padding:clamp(88px,10vw,140px) 0 clamp(96px,11vw,150px);background:#F7F6F2}
 .mr-head{text-align:center;margin-bottom:clamp(40px,4.5vw,56px)}
 .mr-en{margin:0 0 22px;font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:400;font-size:clamp(20px,2vw,26px);letter-spacing:.18em;color:#9A7B3C}
 .mr-ja{margin:0;font-family:'Shippori Mincho',serif;font-weight:400;font-size:clamp(24px,2.8vw,34px);letter-spacing:.22em;line-height:2.1;color:#1F2A22}
@@ -210,7 +211,7 @@ section{padding:72px 0}
 @media (max-width:760px){.wk-grid{grid-template-columns:1fr;max-width:420px;margin:0 auto;gap:56px}}
 .merit h3{margin:16px 0 8px;font-size:19px}
 .merit p{margin:0;color:var(--sub)}
-.merit .ph{height:180px}
+.merit .mr-img{width:100%;aspect-ratio:16/9;object-fit:cover}
 
 
 .plans{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;align-items:stretch}
@@ -331,30 +332,6 @@ form .btn{width:100%;margin-top:8px}
     <p class="lead">アプローチからパットまで、<br>本当に打てる。</p>
     <p class="lead">友人と勝負して、<br>子どもと笑って、<br>ひとりで腕を磨く。</p>
   </div>
-  <div class="story">
-    <div class="st-row">
-      <div class="st-pics rv">
-        <div class="st-pic big"><span>[職人が人工芝を張る手元の写真]</span></div>
-        <div class="st-pic small"><span>[パター用人工芝のアップ]</span></div>
-      </div>
-      <div class="st-text rv">
-        <p class="st-en">Our Story</p>
-        <h2 class="st-ttl">人工芝で、<br>ゴルフ場をつくってきました。</h2>
-        <p class="st-p">私たちは、人工芝の施工を専門に手がけてきた会社です。ご自宅のお庭のパターゴルフから、ゴルフ練習場の人工芝工事などの施設まで。人工芝には、強度が高く長期間長持ちすること、ふわふわとした踏み心地、そして雑草も生えないメンテナンスフリーなど、良い面がたくさんあります。</p>
-      </div>
-    </div>
-    <div class="st-row rev">
-      <div class="st-pics rv">
-        <p class="st-sub">だから、10年先まで使い続けられる<br>パター場を、ご自宅に工事できます。</p>
-        <div class="st-pic wide"><span>[下地づくり・傾斜をつくる施工風景]</span></div>
-      </div>
-      <div class="st-text rv">
-        <p class="st-p">下地工事から人工芝の仕上げまで、すべて自社の職人が一貫して施工します。水はけと平らさを整えた下地に傾斜をつくり、パター専用の人工芝を張り上げます。</p>
-        <p class="st-p">芝刈りも、水やりも、雑草取りもいりません。手間をかけることなく、いつでも打てるグリーンが、ずっとお庭にあり続けます。</p>
-        <p class="st-sign"><span class="nb">THE PRIVATE GREEN <i>by</i></span> <span class="nb">日本人工芝計画</span></p>
-      </div>
-    </div>
-  </div>
 </section>
 
 <!-- ===== こんな週末を（3つの使い方：動画フレーム） =====
@@ -389,13 +366,41 @@ form .btn{width:100%;margin-top:8px}
   </div>
 </section>
 
+<!-- ===== Our Story（人工芝でゴルフ場をつくってきました） ===== -->
+<section class="story-sec">
+  <div class="story">
+    <div class="st-row">
+      <div class="st-pics rv">
+        <div class="st-pic big"><span>[職人が人工芝を張る手元の写真]</span></div>
+        <div class="st-pic small"><span>[パター用人工芝のアップ]</span></div>
+      </div>
+      <div class="st-text rv">
+        <p class="st-en">Our Story</p>
+        <h2 class="st-ttl">人工芝で、<br>ゴルフ場をつくってきました。</h2>
+        <p class="st-p">私たちは、人工芝の施工を専門に手がけてきた会社です。ご自宅のお庭のパターゴルフから、ゴルフ練習場の人工芝工事などの施設まで。人工芝には、強度が高く長期間長持ちすること、ふわふわとした踏み心地、そして雑草も生えないメンテナンスフリーなど、良い面がたくさんあります。</p>
+      </div>
+    </div>
+    <div class="st-row rev">
+      <div class="st-pics rv">
+        <p class="st-sub">だから、10年先まで使い続けられる<br>パター場を、ご自宅に工事できます。</p>
+        <div class="st-pic wide"><span>[下地づくり・傾斜をつくる施工風景]</span></div>
+      </div>
+      <div class="st-text rv">
+        <p class="st-p">下地工事から人工芝の仕上げまで、すべて自社の職人が一貫して施工します。水はけと平らさを整えた下地に傾斜をつくり、パター専用の人工芝を張り上げます。</p>
+        <p class="st-p">芝刈りも、水やりも、雑草取りもいりません。手間をかけることなく、いつでも打てるグリーンが、ずっとお庭にあり続けます。</p>
+        <p class="st-sign"><span class="nb">THE PRIVATE GREEN <i>by</i></span> <span class="nb">日本人工芝計画</span></p>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section class="merits">
   <div class="wrap">
     <div class="mr-head"><p class="mr-en">Your Own Green</p><h2 class="mr-ja">本当に打てるから、<br>本気になれる。</h2><span class="mr-line"></span></div>
     <div class="grid3">
-      <div class="merit"><div class="ph">[写真：友人とアプローチ勝負、カップインで盛り上がる]</div><h3>3つのミニコースで、<br>友人と本気で勝負できる</h3><p>打数を競えるコース設計。アプローチからカップインまで、1打で盛り上がる。</p></div>
-      <div class="merit"><div class="ph">[写真：砲台グリーンへのアプローチショット]</div><h3>本当に打てる、本物の手応え</h3><p>傾斜と砲台グリーンで、コースさながらのアプローチとパットが打てる。</p></div>
-      <div class="merit"><div class="ph">[写真：朝、ひとりでパターを転がす]</div><h3>もちろん、毎日の練習にも</h3><p>玄関を出ればグリーン。朝の5分で、週末のスコアが変わる。</p></div>
+      <div class="merit"><img class="mr-img" src="img/merit-friends.jpg" alt="カップインで盛り上がる友人たち" loading="lazy"><h3>3つのミニコースで、<br>友人と本気で勝負できる</h3><p>打数を競えるコース設計。アプローチからカップインまで、1打で盛り上がる。</p></div>
+      <div class="merit"><img class="mr-img" src="img/merit-approach.jpg" alt="砲台グリーンへのアプローチショット" loading="lazy"><h3>本当に打てる、本物の手応え</h3><p>傾斜と砲台グリーンで、コースさながらのアプローチとパットが打てる。</p></div>
+      <div class="merit"><img class="mr-img" src="img/merit-morning.jpg" alt="出勤前、玄関前のグリーンでパター練習" loading="lazy"><h3>もちろん、毎日の練習にも</h3><p>玄関を出ればグリーン。朝の5分で、週末のスコアが変わる。</p></div>
     </div>
   </div>
 </section>
