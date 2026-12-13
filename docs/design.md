@@ -1,7 +1,7 @@
 # THE PRIVATE GREEN LP — デザイン仕様書
 
 - 対象：`index.html`（HTML・CSS・JavaScriptを1ファイルにまとめた静的ページ。ビルド不要）
-- 基準日：2026-12-08 時点の公開プレビュー版
+- 基準日：2026-12-13 時点のテスト環境（theprivategarden.asitamoasobou.workers.dev）
 - 文章・リンク・フォームの中身は `content.md` を参照。
 - 参考にしたデザイン：UMITO（umito.jp）の高級感。明朝体＋英字斜体＋広い余白。
 
@@ -12,8 +12,8 @@
 ```
 /
 ├─ index.html              … ページ本体（CSS・JSを中に含む）
-├─ hero-pc.mp4             … トップ動画 PC用（1344×768、無音、約1.2MB）
-├─ hero-sp.mp4             … トップ動画 スマホ用（720×1280、無音、約0.6MB）
+├─ hero-pc.mp4             … トップ動画 PC用（1280×720、24fps、約17.5秒、無音、約3.6MB）
+├─ hero-sp.mp4             … トップ動画 スマホ用（720×1280、24fps、約17.5秒、無音、約1.9MB）
 ├─ hero-poster.jpg         … PC用の静止画（動画が流れないとき）
 ├─ hero-poster-sp.jpg      … スマホ用の静止画
 ├─ img/
@@ -23,6 +23,7 @@
 ```
 
 - 動画は H.264（mp4）、音声なし、`faststart`（読み込みながら再生できる形式）で書き出し。
+- トップ動画の作り方：元動画（1920×1080、約13.2秒）を75%の速さにし、コマの間を補間（ffmpeg minterpolate）してなめらかにした。PC用は1280×720に縮小、スマホ用は中央を608×1080で縦に切り抜いて720×1280にした。静止画（poster）は各動画の1コマ目。
 - 外部から読み込むのは Google Fonts だけ。ライブラリは使っていません。
 
 ## 2. 色
@@ -210,5 +211,6 @@ Git に入れる前に消しても、見た目は変わりません。
 ## 8. Cloudflare Pages での公開メモ
 
 - ビルドの設定は不要（Framework preset：None、Build command：空、出力ディレクトリ：`/`）。
-- 1ファイル25MBまでの制限があるが、動画は約1.2MBなので問題なし。
+- 1ファイル25MBまでの制限があるが、動画は最大約3.6MBなので問題なし。
+- 現在はCloudflare Workers（`theprivategarden.asitamoasobou.workers.dev`）でGitHubの `main` ブランチから自動公開している。
 - フォームを動かすには、送信先を別に用意する（Cloudflare Pages Functions、または Formspree などの外部サービス）。写真を受け取る `#form` は、ファイル添付に対応した送信先が必要。
