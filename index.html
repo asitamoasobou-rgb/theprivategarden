@@ -116,6 +116,8 @@ section{padding:72px 0}
 .st-pic{display:flex;align-items:center;justify-content:center;color:rgba(255,255,255,.8);font-size:13px;letter-spacing:.12em;text-align:center;padding:12px}
 .st-pic.big{aspect-ratio:4/5;width:82%;background:linear-gradient(160deg,#7A8F72,#2C4232)}
 .st-pic.small{position:absolute;right:0;bottom:-12%;width:46%;aspect-ratio:1/1;background:linear-gradient(160deg,#9DB08F,#4A6346);outline:1px solid #B8934A;outline-offset:10px;box-shadow:0 24px 50px rgba(0,0,0,.18)}
+.st-pic.has-img{padding:0;background:#2C4232}
+.st-pic.has-img img{display:block;width:100%;height:100%;object-fit:cover}
 .st-pic.wide{aspect-ratio:3/2;background:linear-gradient(160deg,#6F8668,#2A3E2F)}
 .st-sub{margin:0 0 clamp(24px,3vw,36px);font-family:'Shippori Mincho',serif;font-weight:500;font-size:clamp(17px,1.9vw,22px);letter-spacing:.14em;line-height:2;color:#7A6230;padding-left:18px;border-left:1px solid #B8934A}
 .st-num{position:absolute;left:-.1em;top:-1.1em;margin:0;font-family:'Cormorant Garamond',serif;font-style:italic;font-size:clamp(40px,6vw,80px);color:rgba(184,147,74,.35);letter-spacing:.04em;line-height:1}
@@ -373,8 +375,8 @@ form .btn{width:100%;margin-top:8px}
   <div class="story">
     <div class="st-row">
       <div class="st-pics rv">
-        <div class="st-pic big"><span>[職人が人工芝を張る手元の写真]</span></div>
-        <div class="st-pic small"><span>[パター用人工芝のアップ]</span></div>
+        <div class="st-pic big has-img"><img src="img/story-craft.jpg" alt="カップの縁を専用カッターで仕上げる職人" loading="lazy"></div>
+        <div class="st-pic small has-img"><img src="img/story-green.jpg" alt="カップ横のゴルフボールとパター用人工芝" loading="lazy"></div>
       </div>
       <div class="st-text rv">
         <p class="st-en">Our Story</p>
@@ -385,7 +387,7 @@ form .btn{width:100%;margin-top:8px}
     <div class="st-row rev">
       <div class="st-pics rv">
         <p class="st-sub">だから、10年先まで使い続けられる<br>パター場を、ご自宅に工事できます。</p>
-        <div class="st-pic wide"><span>[下地づくり・傾斜をつくる施工風景]</span></div>
+        <div class="st-pic wide has-img"><img src="img/story-base.jpg" alt="水平器で下地の平らさと傾斜を確かめる職人" loading="lazy"></div>
       </div>
       <div class="st-text rv">
         <p class="st-p">下地工事から人工芝の仕上げまで、すべて自社の職人が一貫して施工します。水はけと平らさを整えた下地に傾斜をつくり、パター専用の人工芝を張り上げます。</p>
