@@ -151,20 +151,23 @@ section{padding:72px 0}
 .ov-title{margin:0;font-family:'Cormorant Garamond',serif;font-weight:400;font-size:clamp(64px,11vw,128px);line-height:.95;letter-spacing:.01em;color:#1A1A1A}
 .ov-title i{font-style:italic}
 .ov-sub{margin:28px 0 0;font-family:'Shippori Mincho',serif;letter-spacing:.3em;font-size:14px;color:#6b6b6b}
-.ov-track{display:flex;gap:clamp(12px,2vw,28px);overflow-x:auto;scroll-snap-type:x mandatory;padding:0 calc((100vw - min(760px,88vw))/2);scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.ov-track{display:flex;gap:clamp(14px,1.6vw,24px);overflow-x:auto;scroll-snap-type:x mandatory;padding:6px max(20px,calc((100vw - 1180px)/2)) 18px;scroll-padding:0 max(20px,calc((100vw - 1180px)/2));scrollbar-width:none;-webkit-overflow-scrolling:touch}
 .ov-track::-webkit-scrollbar{display:none}
-.ov-card{flex:0 0 min(760px,88vw);scroll-snap-align:center}
-.ov-img{aspect-ratio:3/2;background:linear-gradient(135deg,#cfd8cc,#9fb39a);display:flex;align-items:center;justify-content:center;color:#fff;font-size:14px;letter-spacing:.1em}
-.ov-body{padding:clamp(28px,4vw,44px) clamp(4px,1vw,8px) 0}
-.ov-body h3{margin:0 0 22px;font-family:'Shippori Mincho',serif;font-weight:500;font-size:clamp(19px,2.2vw,24px);letter-spacing:.14em;line-height:1.9;color:#1A1A1A}
-.ov-who{margin:0 0 6px;font-family:'Shippori Mincho',serif;letter-spacing:.18em;font-size:15px;color:#333}
-.ov-at{margin:0;font-family:'Shippori Mincho',serif;letter-spacing:.18em;font-size:15px;color:#333}
-.ov-at i{font-family:'Cormorant Garamond',serif;font-size:20px;color:#9A7B3C;margin-right:6px}
+.ov-card{flex:0 0 clamp(280px,31vw,460px);scroll-snap-align:start;background:#fff;border-radius:6px;overflow:hidden;box-shadow:0 6px 24px rgba(0,0,0,.06)}
+.ov-img{aspect-ratio:16/10;background:linear-gradient(135deg,#cfd8cc,#9fb39a);display:flex;align-items:center;justify-content:center;color:#fff;font-size:14px;letter-spacing:.1em}
+.ov-body{padding:18px 20px 22px}
+.ov-ov{position:absolute;inset:0;z-index:1;display:flex;flex-direction:column;justify-content:space-between;padding:18px 20px;background:linear-gradient(180deg,rgba(0,0,0,.62) 0%,rgba(0,0,0,.08) 48%,rgba(0,0,0,.08) 58%,rgba(0,0,0,.6) 100%);color:#fff;text-align:left}
+.ov-ov h3{margin:0;font-family:'Shippori Mincho',serif;font-weight:500;font-size:clamp(15px,1.3vw,18px);letter-spacing:.12em;line-height:1.75;color:#fff;text-shadow:0 1px 8px rgba(0,0,0,.35)}
+@media (max-width:600px){.ov-card{flex-basis:80vw}.ov-img{aspect-ratio:4/3}.ov-ov{padding:16px}}
+.ov-ex{margin:0;font-size:13.5px;line-height:1.9;letter-spacing:.04em;color:#444;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.ov-who{margin:0;font-family:'Shippori Mincho',serif;letter-spacing:.16em;font-size:12.5px;color:#fff}
+.ov-at{margin:2px 0 0;font-family:'Shippori Mincho',serif;letter-spacing:.16em;font-size:12.5px;color:#fff}
+.ov-at i{font-family:'Cormorant Garamond',serif;font-size:15px;color:#E2C98F;margin-right:4px}
 .ov-card{cursor:pointer}
 .ov-img{position:relative;overflow:hidden}
 .ov-img img,.ov-m-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.2s ease}
 .ov-card:hover .ov-img img{transform:scale(1.04)}
-.ov-more{display:inline-flex;align-items:center;gap:12px;margin-top:26px;padding-bottom:6px;border-bottom:1px solid #1A1A1A;font-family:'Cormorant Garamond',serif;font-size:15px;letter-spacing:.24em;color:#1A1A1A}
+.ov-more{display:inline-flex;align-items:center;gap:12px;margin-top:14px;padding-bottom:4px;border-bottom:1px solid #1A1A1A;font-family:'Cormorant Garamond',serif;font-size:13px;letter-spacing:.24em;color:#1A1A1A}
 .ov-more b{font-weight:400;font-size:18px}
 .ov-modal{position:fixed;inset:0;z-index:300;display:flex;align-items:center;justify-content:center}
 .ov-modal[hidden]{display:none}
@@ -493,11 +496,12 @@ p,li,figcaption{text-wrap:pretty}
   <div class="ov-track" id="ovTrack">
 <!-- ※オーナー様の声は仮の文章です。公開前に実際のお客様の声（ご本人の了承済み）に差し替えてください -->
       <article class="ov-card" data-ov="1" tabindex="0" role="button" aria-haspopup="dialog" aria-label="オーナー様の声 1 を詳しく読む">
-        <div class="ov-img"><img src="img/voice-1-1.jpg" alt="" loading="lazy" onerror="this.remove()"><span>[写真 1-1：お庭の<wbr>全景]</span></div>
+        <div class="ov-img"><img src="img/voice-1-1.jpg" alt="" loading="lazy" onerror="this.remove()"><span>[写真 1-1：お庭の<wbr>全景]</span><div class="ov-ov"><h3>まさか<wbr>自宅の<wbr>庭で、<br>本気の<wbr>アプローチ練習が<br>できるとは。</h3><div class="ov-id"><p class="ov-who">40代 ／ 経営者</p><p class="ov-at"><i>at</i> 神奈川県横浜市</p></div></div></div>
         <div class="ov-body">
-          <h3>まさか<wbr>自宅の<wbr>庭で、<br>本気の<wbr>アプローチ練習が<br>できるとは。</h3>
-          <p class="ov-who">40代 ／ 経営者</p>
-          <p class="ov-at"><i>at</i> 神奈川県横浜市</p>
+          <p class="ov-ex">練習場に<wbr>通っても、<wbr>アプローチと<wbr>パターだけは<wbr>なかなか<wbr>練習できない。<wbr>それが<wbr>長年の<wbr>悩みでした。<wbr>庭に<wbr>グリーンを、と<wbr>相談した<wbr>ときも、<wbr>正直<wbr>「パター練習マットの<wbr>大きい<wbr>版」くらいを<wbr>想像していたんです。</p>
+          
+          
+          
           <span class="ov-more">READ MORE<b>＋</b></span>
         </div>
         <template class="ov-detail">
@@ -514,11 +518,12 @@ p,li,figcaption{text-wrap:pretty}
         </template>
       </article>
       <article class="ov-card" data-ov="2" tabindex="0" role="button" aria-haspopup="dialog" aria-label="オーナー様の声 2 を詳しく読む">
-        <div class="ov-img"><img src="img/voice-2-1.jpg" alt="" loading="lazy" onerror="this.remove()"><span>[写真 2-1：お庭の<wbr>全景]</span></div>
+        <div class="ov-img"><img src="img/voice-2-1.jpg" alt="" loading="lazy" onerror="this.remove()"><span>[写真 2-1：お庭の<wbr>全景]</span><div class="ov-ov"><h3>休みの<wbr>日は、<br>友人たちが<wbr>集まる<br>“我が<wbr>家の<wbr>ゴルフ場”に。</h3><div class="ov-id"><p class="ov-who">50代 ／ 経営者</p><p class="ov-at"><i>at</i> 東京都品川区</p></div></div></div>
         <div class="ov-body">
-          <h3>休みの<wbr>日は、<br>友人たちが<wbr>集まる<br>“我が<wbr>家の<wbr>ゴルフ場”に。</h3>
-          <p class="ov-who">50代 ／ 経営者</p>
-          <p class="ov-at"><i>at</i> 東京都品川区</p>
+          <p class="ov-ex">ゴルフ仲間とは、<wbr>コースに<wbr>行かないと<wbr>会えない<wbr>関係でした。<wbr>家に<wbr>呼べる<wbr>場所が<wbr>あったら<wbr>いいのに、と<wbr>ずっと<wbr>思っていましたが、<wbr>まさか<wbr>庭<wbr>その<wbr>ものを<wbr>ゴルフ場に<wbr>できるとは<wbr>考えてもいませんでした。</p>
+          
+          
+          
           <span class="ov-more">READ MORE<b>＋</b></span>
         </div>
         <template class="ov-detail">
@@ -535,11 +540,12 @@ p,li,figcaption{text-wrap:pretty}
         </template>
       </article>
       <article class="ov-card" data-ov="3" tabindex="0" role="button" aria-haspopup="dialog" aria-label="オーナー様の声 3 を詳しく読む">
-        <div class="ov-img"><img src="img/voice-3-1.jpg" alt="" loading="lazy" onerror="this.remove()"><span>[写真 3-1：お庭の<wbr>全景]</span></div>
+        <div class="ov-img"><img src="img/voice-3-1.jpg" alt="" loading="lazy" onerror="this.remove()"><span>[写真 3-1：お庭の<wbr>全景]</span><div class="ov-ov"><h3>子どもと<wbr>過ごす<wbr>時間が、<br>こんなに<wbr>増えるとは<br>思いませんでした。</h3><div class="ov-id"><p class="ov-who">40代 ／ 医師</p><p class="ov-at"><i>at</i> 千葉県木更津市</p></div></div></div>
         <div class="ov-body">
-          <h3>子どもと<wbr>過ごす<wbr>時間が、<br>こんなに<wbr>増えるとは<br>思いませんでした。</h3>
-          <p class="ov-who">40代 ／ 医師</p>
-          <p class="ov-at"><i>at</i> 千葉県木更津市</p>
+          <p class="ov-ex">平日は<wbr>帰りが<wbr>遅く、<wbr>休日も<wbr>家で<wbr>ゆっくりするだけ。<wbr>子どもと<wbr>何かを<wbr>一緒に<wbr>する<wbr>時間が<wbr>少ない<wbr>ことが、<wbr>ずっと<wbr>気に<wbr>なっていました。<wbr>庭を<wbr>何とか<wbr>したいと<wbr>思っていた<wbr>ときに、<wbr>この<wbr>プランを<wbr>知りました。</p>
+          
+          
+          
           <span class="ov-more">READ MORE<b>＋</b></span>
         </div>
         <template class="ov-detail">
@@ -695,8 +701,9 @@ setTimeout(function(){var hd=document.querySelector('.header');if(hd)hd.classLis
 }
 
 (function(){var t=document.getElementById('ovTrack');if(!t)return;var c=t.querySelectorAll('.ov-card'),d=document.querySelectorAll('#ovDots span');
-function idx(){var m=t.scrollLeft+t.clientWidth/2,b=0,bd=1e9;c.forEach(function(e,i){var x=e.offsetLeft+e.offsetWidth/2,dd=Math.abs(x-m);if(dd<bd){bd=dd;b=i}});return b}
-function go(i){i=Math.max(0,Math.min(c.length-1,i));t.scrollTo({left:c[i].offsetLeft-(t.clientWidth-c[i].offsetWidth)/2,behavior:'smooth'})}
+function pad(){return parseFloat(getComputedStyle(t).paddingLeft)||0}
+function idx(){var x=t.scrollLeft+pad(),b=0,bd=1e9;c.forEach(function(e,i){var dd=Math.abs(e.offsetLeft-x);if(dd<bd){bd=dd;b=i}});if(t.scrollLeft+t.clientWidth>=t.scrollWidth-4)b=c.length-1;return b}
+function go(i){i=Math.max(0,Math.min(c.length-1,i));t.scrollTo({left:c[i].offsetLeft-pad(),behavior:'smooth'})}
 t.addEventListener('scroll',function(){var i=idx();d.forEach(function(e,j){e.classList.toggle('on',j===i)})},{passive:true});
 document.getElementById('ovPrev').onclick=function(){go(idx()-1)};document.getElementById('ovNext').onclick=function(){go(idx()+1)};})();
 
