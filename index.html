@@ -160,6 +160,27 @@ section{padding:72px 0}
 .ov-who{margin:0 0 6px;font-family:'Shippori Mincho',serif;letter-spacing:.18em;font-size:15px;color:#333}
 .ov-at{margin:0;font-family:'Shippori Mincho',serif;letter-spacing:.18em;font-size:15px;color:#333}
 .ov-at i{font-family:'Cormorant Garamond',serif;font-size:20px;color:#9A7B3C;margin-right:6px}
+.ov-card{cursor:pointer}
+.ov-img{position:relative;overflow:hidden}
+.ov-img img,.ov-m-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.2s ease}
+.ov-card:hover .ov-img img{transform:scale(1.04)}
+.ov-more{display:inline-flex;align-items:center;gap:12px;margin-top:26px;padding-bottom:6px;border-bottom:1px solid #1A1A1A;font-family:'Cormorant Garamond',serif;font-size:15px;letter-spacing:.24em;color:#1A1A1A}
+.ov-more b{font-weight:400;font-size:18px}
+.ov-modal{position:fixed;inset:0;z-index:300;display:flex;align-items:center;justify-content:center}
+.ov-modal[hidden]{display:none}
+.ov-m-bg{position:absolute;inset:0;background:rgba(15,25,18,.72);animation:fadeIn .4s ease both}
+.ov-m-box{position:relative;width:min(820px,92vw);max-height:88vh;overflow-y:auto;background:#F7F6F2;padding:clamp(28px,5vw,64px) clamp(20px,5vw,64px) clamp(32px,5vw,56px);animation:fadeIn .5s ease both;-webkit-overflow-scrolling:touch}
+.ov-m-x{position:fixed;top:16px;right:16px;width:48px;height:48px;border:0;background:#1F3A2A;color:#fff;font-size:22px;cursor:pointer;z-index:2}
+.ov-m-img{position:relative;aspect-ratio:3/2;margin:0 0 28px;background:linear-gradient(135deg,#cfd8cc,#9fb39a);display:flex;align-items:center;justify-content:center;color:#fff;font-size:13px;letter-spacing:.1em;overflow:hidden}
+.ov-m-lead{clear:both;margin:0 0 14px;font-family:'Shippori Mincho',serif;font-weight:500;font-size:clamp(20px,2.6vw,26px);letter-spacing:.1em;line-height:1.8;color:#1A1A1A}
+.ov-m-who{margin:0 0 28px;font-family:'Shippori Mincho',serif;letter-spacing:.14em;font-size:14px;color:#555}
+.ov-m-who i{font-family:'Cormorant Garamond',serif;font-size:18px;color:#9A7B3C}
+.ov-m-in h4{display:flex;align-items:center;gap:14px;margin:40px 0 14px;font-family:'Shippori Mincho',serif;font-weight:500;font-size:18px;letter-spacing:.16em;color:#1F3A2A}
+.ov-m-in h4::before{content:"";width:28px;height:1px;background:#B8934A}
+.ov-m-txt{margin:0 0 28px;font-size:15px;line-height:2.1;letter-spacing:.06em;color:#333}
+.ov-m-close{display:block;margin:20px auto 0;padding:14px 56px;background:none;border:1px solid #1A1A1A;font-family:'Shippori Mincho',serif;letter-spacing:.3em;cursor:pointer}
+body.ov-lock{overflow:hidden}
+@media (max-width:600px){.ov-m-box{width:100vw;max-height:100%;height:100%}.ov-modal{align-items:stretch}.ov-m-txt{font-size:14px}}
 .ov-nav{display:flex;align-items:center;justify-content:center;gap:clamp(36px,6vw,72px);margin-top:clamp(40px,5vw,56px)}
 .ov-arrow{background:none;border:0;font-family:'Cormorant Garamond',serif;font-size:30px;color:#333;cursor:pointer;padding:4px 10px}
 .ov-dots{display:flex;gap:14px}
@@ -293,7 +314,7 @@ form .btn{width:100%;margin-top:8px}
   .fixed-cta .f-contact{border:1px solid var(--ink);color:var(--ink)}
   body{padding-bottom:120px}
 }
-/* 日本語の改行：文節（<wbr>）の位置でだけ改行する */
+/* 日本語の改行：文節（）の位置でだけ改行する */
 body{word-break:keep-all;overflow-wrap:break-word;line-break:strict}
 h1,h2,h3,.lead,.st-sub,.wk-ja,.mr-ja{text-wrap:balance}
 p,li,figcaption{text-wrap:pretty}
@@ -364,7 +385,7 @@ p,li,figcaption{text-wrap:pretty}
       </figure>
       <figure class="wk-item">
         <div class="vframe">
-          <img src="img/scene-family.jpg" alt="息子とパター対決をする家族" loading="lazy">
+          <img src="img/scene-family.jpg" alt="息子のパターを見守る父親" loading="lazy">
           <figcaption><span class="wk-no">With Family</span>息子と<wbr>パター対決。<br>初めての<wbr>カップインを、<br>家族みんなで<wbr>喜ぶ。</figcaption>
         </div>
       </figure>
@@ -410,7 +431,7 @@ p,li,figcaption{text-wrap:pretty}
   <div class="wrap">
     <div class="mr-head"><p class="mr-en">Your Own Green</p><h2 class="mr-ja">本当に<wbr>打てるから、<br>本気に<wbr>なれる。</h2><span class="mr-line"></span></div>
     <div class="grid3">
-      <div class="merit"><img class="mr-img" src="img/merit-friends.jpg" alt="カップインで盛り上がる友人たち" loading="lazy"><h3>3つの<wbr>ミニコースで、<br>友人と<wbr>本気で<wbr>勝負できる</h3><p>打数を<wbr>競える<wbr>コース設計。<wbr>アプローチから<wbr>カップインまで、<wbr>1打で<wbr>盛り上がる。</p></div>
+      <div class="merit"><img class="mr-img" src="img/merit-friends.jpg" alt="3つのカップがあるグリーンで友人とパター勝負" loading="lazy"><h3>3つの<wbr>ミニコースで、<br>友人と<wbr>本気で<wbr>勝負できる</h3><p>打数を<wbr>競える<wbr>コース設計。<wbr>アプローチから<wbr>カップインまで、<wbr>1打で<wbr>盛り上がる。</p></div>
       <div class="merit"><img class="mr-img" src="img/merit-approach.jpg" alt="砲台グリーンへのアプローチショット" loading="lazy"><h3>本当に<wbr>打てる、<wbr>本物の<wbr>手応え</h3><p>傾斜と<wbr>砲台グリーンで、<wbr>コースさながらの<wbr>アプローチと<wbr>パットが<wbr>打てる。</p></div>
       <div class="merit"><img class="mr-img" src="img/merit-morning.jpg" alt="出勤前、玄関前のグリーンでパター練習" loading="lazy"><h3>もちろん、<wbr>毎日の<wbr>練習にも</h3><p>玄関を<wbr>出れば<wbr>グリーン。<wbr>朝の<wbr>5分で、<wbr>週末の<wbr>スコアが<wbr>変わる。</p></div>
     </div>
@@ -447,7 +468,7 @@ p,li,figcaption{text-wrap:pretty}
       <div class="plan main">
         <p class="badge">いちばん選ばれています</p>
         <h3>SHORT GAME GARDEN</h3>
-        <p class="yen">318〜472万円<span>（税抜）</span></p>
+        <p class="yen">318〜572万円<span>（税抜）</span></p>
         <p class="size">目安の<wbr>広さ 30〜45㎡</p>
         <p>友人や<wbr>家族と<wbr>打数を<wbr>競える<wbr>3コース。<wbr>オーダーメイド形状の<wbr>グリーンと<wbr>砲台グリーンで、<wbr>ランニングアプローチや<wbr>左足上がりまで<wbr>実戦的に。<wbr>カップ3つ。<wbr>バンカーの<wbr>設置や、<wbr>フルショットの<wbr>練習にも<wbr>対応できます。</p>
         <p class="svc">実戦想定の<wbr>レイアウト設計／施工後<wbr>6年保証</p>
@@ -470,31 +491,72 @@ p,li,figcaption{text-wrap:pretty}
     <p class="ov-sub">オーナー様の<wbr>声</p>
   </div>
   <div class="ov-track" id="ovTrack">
-      <article class="ov-card">
-        <div class="ov-img"><span>[お客様の<wbr>お庭の<wbr>写真 1]</span></div>
+<!-- ※オーナー様の声は仮の文章です。公開前に実際のお客様の声（ご本人の了承済み）に差し替えてください -->
+      <article class="ov-card" data-ov="1" tabindex="0" role="button" aria-haspopup="dialog" aria-label="オーナー様の声 1 を詳しく読む">
+        <div class="ov-img"><img src="img/voice-1-1.jpg" alt="" loading="lazy" onerror="this.remove()"><span>[写真 1-1：お庭の<wbr>全景]</span></div>
         <div class="ov-body">
-          <h3>[お客様の<wbr>声の<wbr>見出し：例）<wbr>週末、<wbr>友人が<wbr>自然と<wbr>集まる<wbr>庭に<wbr>なりました]</h3>
-          <p class="ov-who">[○様　40代 ／ ご職業]</p>
-          <p class="ov-at"><i>at</i> [地域]<wbr>　SHORT GAME GARDEN</p>
+          <h3>まさか<wbr>自宅の<wbr>庭で、<br>本気の<wbr>アプローチ練習が<br>できるとは。</h3>
+          <p class="ov-who">[○様]<wbr>　50代 ／ 会社経営</p>
+          <p class="ov-at"><i>at</i> [埼玉県]<wbr>　<span class="nw">SHORT GAME GARDEN</span></p>
+          <span class="ov-more">READ MORE<b>＋</b></span>
         </div>
+        <template class="ov-detail">
+          <div class="ov-m-img"><img src="img/voice-1-1.jpg" alt="" onerror="this.remove()"><span>[写真 1-1：お庭の<wbr>全景]</span></div>
+          <p class="ov-m-lead">まさか<wbr>自宅の<wbr>庭で、<wbr>本気の<wbr>アプローチ練習が<wbr>できるとは。</p>
+          <p class="ov-m-who">[○様]<wbr>　50代 ／ 会社経営　<i>at</i> [埼玉県]<wbr>　<span class="nw">SHORT GAME GARDEN</span></p>
+          <p class="ov-m-txt">練習場に<wbr>通っても、<wbr>アプローチと<wbr>パターだけは<wbr>なかなか<wbr>練習できない。<wbr>それが<wbr>長年の<wbr>悩みでした。<wbr>庭に<wbr>グリーンを、と<wbr>相談した<wbr>ときも、<wbr>正直<wbr>「パター練習マットの<wbr>大きい<wbr>版」くらいを<wbr>想像していたんです。</p>
+          <h4>ご依頼の<wbr>決め手</h4>
+          <p class="ov-m-txt">決め手は、<wbr>人工芝専門店ならではの<wbr>技術の<wbr>高さです。<wbr>打ち合わせでは、<wbr>パター専用の<wbr>芝の<wbr>転がりの<wbr>違いや、<wbr>下地で<wbr>傾斜を<wbr>つくる<wbr>方法を、<wbr>実際の<wbr>サンプルを<wbr>使って<wbr>説明してくれました。<wbr>砲台グリーンの<wbr>角度まで<wbr>細かく<wbr>相談でき、<wbr>「この<wbr>会社は<wbr>本当に<wbr>ゴルフの<wbr>芝を<wbr>分かっている」と<wbr>感じて<wbr>依頼を<wbr>決めました。</p>
+          <div class="ov-m-img"><img src="img/voice-1-2.jpg" alt="" loading="lazy" onerror="this.remove()"><span>[写真 1-2：別の<wbr>角度から]</span></div>
+          <h4>工事後の<wbr>変化</h4>
+          <p class="ov-m-txt">今では、<wbr>仕事から<wbr>帰って<wbr>15分、<wbr>ボールを<wbr>転が<wbr>すのが<wbr>毎日の<wbr>日課です。<wbr>庭に<wbr>出ると、<wbr>コースに<wbr>来たような<wbr>気分に<wbr>なります。<wbr>左足上がりからの<wbr>寄せも<wbr>練習できるので、<wbr>ラウンドでの<wbr>アプローチに<wbr>自信が<wbr>持てるようになりました。</p>
+          <div class="ov-m-img"><img src="img/voice-1-3.jpg" alt="" loading="lazy" onerror="this.remove()"><span>[写真 1-3：グリーンの<wbr>アップ]</span></div>
+        </template>
       </article>
-      <article class="ov-card">
-        <div class="ov-img"><span>[お客様の<wbr>お庭の<wbr>写真 2]</span></div>
+      <article class="ov-card" data-ov="2" tabindex="0" role="button" aria-haspopup="dialog" aria-label="オーナー様の声 2 を詳しく読む">
+        <div class="ov-img"><img src="img/voice-2-1.jpg" alt="" loading="lazy" onerror="this.remove()"><span>[写真 2-1：お庭の<wbr>全景]</span></div>
         <div class="ov-body">
-          <h3>[お客様の<wbr>声の<wbr>見出し：例）<wbr>息子との<wbr>勝負が、<wbr>休日の<wbr>いちばんの<wbr>楽しみに<wbr>]</h3>
-          <p class="ov-who">[○様　40代 ／ ご職業]</p>
-          <p class="ov-at"><i>at</i> [地域]<wbr>　PUTTING LOUNGE</p>
+          <h3>休みの<wbr>日は、<br>友人たちが<wbr>集まる<br>“我が<wbr>家の<wbr>ゴルフ場”に。</h3>
+          <p class="ov-who">[○様]<wbr>　50代 ／ 会社役員</p>
+          <p class="ov-at"><i>at</i> [東京都]　<span class="nw">PRIVATE COURSE</span></p>
+          <span class="ov-more">READ MORE<b>＋</b></span>
         </div>
+        <template class="ov-detail">
+          <div class="ov-m-img"><img src="img/voice-2-1.jpg" alt="" onerror="this.remove()"><span>[写真 2-1：お庭の<wbr>全景]</span></div>
+          <p class="ov-m-lead">休みの<wbr>日は、<wbr>友人たちが<wbr>集まる<wbr>“我が<wbr>家の<wbr>ゴルフ場”に。</p>
+          <p class="ov-m-who">[○様]<wbr>　50代 ／ 会社役員　<i>at</i> [東京都]　<span class="nw">PRIVATE COURSE</span></p>
+          <p class="ov-m-txt">ゴルフ仲間とは、<wbr>コースに<wbr>行かないと<wbr>会えない<wbr>関係でした。<wbr>家に<wbr>呼べる<wbr>場所が<wbr>あったら<wbr>いいのに、と<wbr>ずっと<wbr>思っていましたが、<wbr>まさか<wbr>庭<wbr>その<wbr>ものを<wbr>ゴルフ場に<wbr>できるとは<wbr>考えてもいませんでした。</p>
+          <h4>ご依頼の<wbr>決め手</h4>
+          <p class="ov-m-txt">決め手は、<wbr>外構や<wbr>植栽まで<wbr>含めて、<wbr>庭全体を<wbr>一つの<wbr>空間と<wbr>して<wbr>設計してくれる<wbr>提案力です。<wbr>完成イメー<wbr>ジ動画で、<wbr>友人たちと<wbr>打っている<wbr>姿まで<wbr>想像できました。<wbr>役員の<wbr>方が<wbr>最初から<wbr>最後まで<wbr>担当してくれたのも、<wbr>安心して<wbr>任せられた<wbr>理由です。</p>
+          <div class="ov-m-img"><img src="img/voice-2-2.jpg" alt="" loading="lazy" onerror="this.remove()"><span>[写真 2-2：別の<wbr>角度から]</span></div>
+          <h4>工事後の<wbr>変化</h4>
+          <p class="ov-m-txt">休みの<wbr>日は、<wbr>朝から<wbr>友人を<wbr>呼んで<wbr>ずっと<wbr>グリーンに<wbr>います。<wbr>ナイター照明が<wbr>あるので、<wbr>夜は<wbr>ワインを<wbr>片手に<wbr>パター勝負。<wbr>来た<wbr>友人は<wbr>みんな<wbr>驚いて、<wbr>「次は<wbr>いつやる？」と<wbr>聞かれるのが、<wbr>ちょっとした<wbr>自慢に<wbr>なっています。</p>
+          <div class="ov-m-img"><img src="img/voice-2-3.jpg" alt="" loading="lazy" onerror="this.remove()"><span>[写真 2-3：グリーンの<wbr>アップ]</span></div>
+        </template>
       </article>
-      <article class="ov-card">
-        <div class="ov-img"><span>[お客様の<wbr>お庭の<wbr>写真 3]</span></div>
+      <article class="ov-card" data-ov="3" tabindex="0" role="button" aria-haspopup="dialog" aria-label="オーナー様の声 3 を詳しく読む">
+        <div class="ov-img"><img src="img/voice-3-1.jpg" alt="" loading="lazy" onerror="this.remove()"><span>[写真 3-1：お庭の<wbr>全景]</span></div>
         <div class="ov-body">
-          <h3>[お客様の<wbr>声の<wbr>見出し：例）<wbr>朝の<wbr>10分の<wbr>練習で、<wbr>寄せの<wbr>感覚が<wbr>変わった]</h3>
-          <p class="ov-who">[○様　50代 ／ ご職業]</p>
-          <p class="ov-at"><i>at</i> [地域]<wbr>　PRIVATE COURSE</p>
+          <h3>子どもと<wbr>過ごす<wbr>時間が、<br>こんなに<wbr>増えるとは<br>思いませんでした。</h3>
+          <p class="ov-who">[○様]<wbr>　40代 ／ 医師</p>
+          <p class="ov-at"><i>at</i> [神奈川県]<wbr>　<span class="nw">PUTTING LOUNGE</span></p>
+          <span class="ov-more">READ MORE<b>＋</b></span>
         </div>
+        <template class="ov-detail">
+          <div class="ov-m-img"><img src="img/voice-3-1.jpg" alt="" onerror="this.remove()"><span>[写真 3-1：お庭の<wbr>全景]</span></div>
+          <p class="ov-m-lead">子どもと<wbr>過ごす<wbr>時間が、<wbr>こんなに<wbr>増えるとは<wbr>思いませんでした。</p>
+          <p class="ov-m-who">[○様]<wbr>　40代 ／ 医師　<i>at</i> [神奈川県]<wbr>　<span class="nw">PUTTING LOUNGE</span></p>
+          <p class="ov-m-txt">平日は<wbr>帰りが<wbr>遅く、<wbr>休日も<wbr>家で<wbr>ゆっくりするだけ。<wbr>子どもと<wbr>何かを<wbr>一緒に<wbr>する<wbr>時間が<wbr>少ない<wbr>ことが、<wbr>ずっと<wbr>気に<wbr>なっていました。<wbr>庭を<wbr>何とか<wbr>したいと<wbr>思っていた<wbr>ときに、<wbr>この<wbr>プランを<wbr>知りました。</p>
+          <h4>ご依頼の<wbr>決め手</h4>
+          <p class="ov-m-txt">決め手は、<wbr>家族みんなが<wbr>安心して<wbr>使える<wbr>芝だった<wbr>ことです。<wbr>転んでも<wbr>痛くない<wbr>ふわふわの<wbr>感触で、<wbr>雑草も<wbr>生えず<wbr>手入れも<wbr>いらない。<wbr>人工芝の<wbr>専門店と<wbr>して、<wbr>子どもが<wbr>遊ぶ庭の<wbr>施工実績が<wbr>多いと<wbr>聞き、<wbr>ここなら<wbr>任せられると<wbr>思いました。</p>
+          <div class="ov-m-img"><img src="img/voice-3-2.jpg" alt="" loading="lazy" onerror="this.remove()"><span>[写真 3-2：別の<wbr>角度から]</span></div>
+          <h4>工事後の<wbr>変化</h4>
+          <p class="ov-m-txt">夕食の<wbr>あとに、<wbr>家族で<wbr>パター対決を<wbr>するのが<wbr>恒例に<wbr>なりました。<wbr>息子は<wbr>すっかり<wbr>ゴルフに<wbr>夢中で、<wbr>妻まで<wbr>参加するように。<wbr>週末は<wbr>朝から<wbr>庭で<wbr>過ごすことが<wbr>増え、<wbr>家族の<wbr>会話も<wbr>自然と<wbr>増えました。</p>
+          <div class="ov-m-img"><img src="img/voice-3-3.jpg" alt="" loading="lazy" onerror="this.remove()"><span>[写真 3-3：グリーンの<wbr>アップ]</span></div>
+        </template>
       </article>
   </div>
+  <div class="ov-modal" id="ovModal" role="dialog" aria-modal="true" aria-label="オーナー様の声" hidden><div class="ov-m-bg" data-close></div><button class="ov-m-x" data-close aria-label="閉じる">×</button><div class="ov-m-box"><div class="ov-m-in" id="ovModalIn"></div><button class="ov-m-close" data-close>閉じる</button></div></div>
   <div class="ov-nav">
     <button class="ov-arrow" id="ovPrev" aria-label="前へ">&lt;</button>
     <div class="ov-dots" id="ovDots"><span class="on"></span><span></span><span></span></div>
@@ -555,7 +617,7 @@ p,li,figcaption{text-wrap:pretty}
       <label>お名前<span class="req">必須</span><input type="text" name="name" autocomplete="name" required></label>
       <label>ご住所<span class="req">必須</span><input type="text" name="address" autocomplete="street-address" required></label>
       <label>メールアドレス<span class="req">必須</span><input type="email" name="email" autocomplete="email" required></label>
-      <label>携帯電話番号<span class="req">必須</span><small class="lbl-note">ショートメールでお知らせします</small><input type="tel" name="mobile" autocomplete="tel" inputmode="tel" required></label>
+      <label>携帯電話番号<span class="req">必須</span><small class="lbl-note">ショートメールで<wbr>お知らせします</small><input type="tel" name="mobile" autocomplete="tel" inputmode="tel" required></label>
       <label>お庭の<wbr>写真<wbr>（2〜3枚）<span class="req">必須</span><input type="file" name="photos" accept="image/*" multiple required></label>
       <label>お庭の<wbr>おおよその<wbr>広さ
         <select name="size"><option>15㎡未満</option><option>15〜30㎡</option><option>30〜45㎡</option><option>45㎡以上</option><option>わからない</option></select>
@@ -600,7 +662,7 @@ p,li,figcaption{text-wrap:pretty}
         <label><input type="radio" name="contact_by" value="どちらでも" checked>どちらでも</label>
       </fieldset>
       <label>気に<wbr>なる<wbr>プラン
-        <select name="plan"><option>まだ決めていない</option><option>PUTTING LOUNGE（100万円〜）</option><option>SHORT GAME GARDEN（318〜472万円）</option><option>PRIVATE COURSE（918万円〜）</option></select>
+        <select name="plan"><option>まだ決めていない</option><option>PUTTING LOUNGE（100万円〜）</option><option>SHORT GAME GARDEN（318〜572万円）</option><option>PRIVATE COURSE（918万円〜）</option></select>
       </label>
       <label>ご相談内容<textarea name="message" rows="5" placeholder="お庭の広さ、ご希望の時期、気になることなど、ご自由にお書きください"></textarea></label>
       <button class="btn" type="submit">無料で<wbr>相談・<wbr>見積もりを<wbr>依頼する</button>
@@ -645,6 +707,14 @@ function show(i){sl[n].classList.remove('on');n=(i+sl.length)%sl.length;sl[n].cl
 document.getElementById('wkPrev').onclick=function(){show(n-1)};document.getElementById('wkNext').onclick=function(){show(n+1)};
 var sx=0;st.addEventListener('touchstart',function(e){sx=e.touches[0].clientX},{passive:true});st.addEventListener('touchend',function(e){var d=e.changedTouches[0].clientX-sx;if(Math.abs(d)>40)show(n+(d<0?1:-1))});show(0);}
 var rv=document.querySelectorAll('.rv');if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.2});rv.forEach(function(e){io.observe(e)})}else rv.forEach(function(e){e.classList.add('in')});})();
+</script>
+<script>
+/* オーナー様の声：カードをタップすると詳細をポップアップで表示 */
+(function(){var m=document.getElementById('ovModal'),inn=document.getElementById('ovModalIn');if(!m)return;var last=null;
+function open(c){var t=c.querySelector('template.ov-detail');if(!t)return;last=c;inn.innerHTML='';inn.appendChild(t.content.cloneNode(true));m.hidden=false;document.body.classList.add('ov-lock');m.querySelector('.ov-m-box').scrollTop=0;m.querySelector('.ov-m-x').focus({preventScroll:true});}
+function close(){m.hidden=true;document.body.classList.remove('ov-lock');if(last)last.focus();}
+document.querySelectorAll('.ov-card[data-ov]').forEach(function(c){var sx=0;c.addEventListener('pointerdown',function(e){sx=e.clientX});c.addEventListener('click',function(e){if(Math.abs(e.clientX-sx)>10)return;open(c)});c.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();open(c)}})});
+m.addEventListener('click',function(e){if(e.target.closest('[data-close]'))close()});document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!m.hidden)close()});})();
 </script>
 </body>
 </html>
