@@ -1,0 +1,10 @@
+// Cloudflare Workers の設定（静的サイト＋独自ドメイン）
+{
+  "name": "theprivategarden",
+  "compatibility_date": "2026-12-01",
+  "assets": { "directory": "." },
+  "routes": [
+    { "pattern": "the-privategreen.com", "custom_domain": true },
+    { "pattern": "www.the-privategreen.com", "custom_domain": true }
+  ]
+}
