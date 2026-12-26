@@ -228,3 +228,4 @@ Git に入れる前に消しても、見た目は変わりません。
 - Owner's Voiceの見出し文字を40〜64pxに縮小、上下の余白も縮小。
 - スロー映像の補間（2026-12-14）：ffmpegのminterpolateはカメラが動く映像で動きが不均一になりカクついたため、バンカーと上空のカットはOpenCVのオプティカルフロー（DIS）で等間隔にコマを補う方法に変更（`tools/slowmo-interp.py 入力.mp4 出力.mp4 3` で3倍スロー）。
 - 電話番号の書体（2026-12-14）：すべての電話番号をゴシック体（Noto Sans JP）に統一。お問い合わせ欄の大きな番号は32〜44pxの太字。スマホ版トップのバンカーのカットは、寄りすぎて砂埃にしか見えなかったため、元の広い画角から縦に切り抜いた（ゴルファーの全身と砂が入る）。
+- 独自ドメイン（2026-12-26）：`the-privategreen.com`（Cloudflare Registrarで取得）と `www.the-privategreen.com` をWorkerのカスタムドメインに設定。設定はリポジトリ直下の `wrangler.jsonc`（`routes` の `custom_domain`）。テスト用の `theprivategarden.asitamoasobou.workers.dev` も `workers_dev: true` で残している。公開しないファイルは `.assetsignore` で除外。

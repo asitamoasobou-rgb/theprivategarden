@@ -3,6 +3,7 @@
   "name": "theprivategarden",
   "compatibility_date": "2026-12-01",
   "assets": { "directory": "." },
+  "workers_dev": true,
   "routes": [
     { "pattern": "the-privategreen.com", "custom_domain": true },
     { "pattern": "www.the-privategreen.com", "custom_domain": true }
